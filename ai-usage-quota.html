@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AI 工具的用量額度是什麼？Claude、ChatGPT 訂閱額度一次看懂</title>
+  <meta name="description" content="AI 訂閱額度是什麼？Claude、ChatGPT 等 AI 工具的付費方案都有用量上限，會在固定或滾動的時間窗內重置。這篇用問答說清楚額度怎麼算、為什麼不是固定訊息數，以及額度用完會怎樣。">
+  <meta name="theme-color" content="#070B18">
+  <link rel="canonical" href="https://quotaradar.pocketjoystudio.com/ai-usage-quota.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="額度雷達">
+  <meta property="og:title" content="AI 工具的用量額度是什麼？Claude、ChatGPT 訂閱額度一次看懂">
+  <meta property="og:description" content="AI 訂閱額度是什麼？Claude、ChatGPT 等 AI 工具的付費方案都有用量上限，會在固定或滾動的時間窗內重置。這篇用問答說清楚額度怎麼算、為什麼不是固定訊息數，以及額度用完會怎樣。">
+  <meta property="og:url" content="https://quotaradar.pocketjoystudio.com/ai-usage-quota.html">
+  <meta property="og:image" content="https://quotaradar.pocketjoystudio.com/assets/img/og-zh.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/style.css">
+  <style>
+  .article{max-width:820px}
+  .article h1{font-size:clamp(30px,4.6vw,44px);line-height:1.3;margin:0 0 16px;font-weight:900}
+  .article h1 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .article .answer{font-size:19px;color:var(--text);background:var(--card);border:1px solid var(--line);border-left:4px solid var(--cyan);border-radius:14px;padding:18px 20px;margin:0 0 8px}
+  .article section.block{padding:34px 0}
+  .article h2{font-size:clamp(22px,3vw,28px);line-height:1.4;margin:0 0 10px;font-weight:900;text-align:left}
+  .article h3{font-size:18px;margin:22px 0 6px}
+  .article p,.article li{color:var(--sub);font-size:16.5px}
+  .article ul{padding-left:1.3em;margin:8px 0}
+  .article li{margin:5px 0}
+  .article a{color:var(--cyan)}
+  .related{display:grid;gap:12px;margin-top:8px}
+  .related a{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--text);font-weight:700}
+  .related a:hover{border-color:var(--indigo)}
+  .faq h3{color:var(--text)}
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "AI 訂閱額度是每個月歸零一次嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不一定。多數服務不是以每月為單位，而是用較短的滾動時間窗（例如數小時）或每週週期來重置，實際規則依各服務而定，請以官方顯示的重置時間為準。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "為什麼我沒送幾則訊息，額度就用掉很多？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "因為額度通常不是只按訊息則數計算。對話越長、附加檔案越大、使用的模型越進階，單次消耗往往越多，所以訊息數少不代表用量少。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "額度用完一定要升級方案才能繼續用嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不用。最常見的做法就是等額度重置後再繼續使用；升級方案只是取得更高上限的選項之一，也可以先改用其他還有額度的 AI 服務。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "免費版和付費版都有額度限制嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "都有。免費版通常上限較低，付費版上限較高，但付費版仍然有上限，只是比較不容易在日常使用中碰到。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "額度雷達可以幫我查哪些 AI 的額度？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "額度雷達支援在 iOS 與 Android 上監控 Claude、ChatGPT、Grok、Gemini、DeepSeek 等多個 AI 服務的剩餘額度與重置時間，部分服務仍在測試中，實際支援清單以官網首頁與 App 內顯示為準。"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="./"><img src="assets/img/icon-192.png" alt="" width="34" height="34">額度雷達</a>
+      <nav class="langs" aria-label="本站導覽"><a href="./">首頁</a><a href="support/">支援</a><a href="privacy/">隱私權政策</a></nav>
+    </div>
+  </header>
+
+  <section class="block">
+    <div class="wrap article">
+      <h1>AI 工具的用量額度<em>是什麼？</em></h1>
+      <p class="answer">AI 工具的用量額度，就是你的訂閱方案在一段時間內可以使用的總量：Claude、ChatGPT 等服務會給每個方案設用量上限，用量會隨使用累積，並在一段時間後重置，所以額度不是買了就能無限用，而是要在重置前把用量分配好。</p>
+    </div>
+  </section>
+
+  <section class="block"><div class="wrap article"><h2>為什麼付費訂閱還會有額度上限？</h2>
+<p>因為每個回答背後都是實際的運算成本。服務商用額度上限來分配運算資源、維持所有使用者的回應速度，所以即使是付費方案，也會有用量限制，而不是無限使用。各方案的上限高低不同，通常方案等級越高，額度越多，但確切數字會隨各家政策調整而變動，應以各服務官方頁面與 App 內顯示為準。</p>
+</div></section>
+  <section class="block"><div class="wrap article"><h2>Claude 的額度是怎麼計算的？</h2>
+<p>依 Anthropic 官方說明，Claude 付費方案的用量限制包含會定期重置的時間窗限制：用量從你開始使用起累積，在重置時間到達後回復。實際能送出的訊息量不是固定數字，會受對話長度、附加檔案、使用的模型與功能影響；長對話和大型檔案通常消耗得比較快。你可以在 Claude 的設定用量頁面查看目前用量與下一次重置時間。</p>
+</div></section>
+  <section class="block"><div class="wrap article"><h2>ChatGPT 的用量限制又是怎麼算的？</h2>
+<p>依 OpenAI 官方說明，ChatGPT 訂閱方案可能包含訊息量等用量上限，尤其在尖峰時段，而且上限可能依系統狀況而有所不同。不同模型與工具（例如進階模型、檔案上傳、圖像生成）往往各自有不同的計算方式或獨立上限，所以「還剩多少」要看你用的是哪個模型與功能，而不是只看總訊息數。</p>
+</div></section>
+  <section class="block"><div class="wrap article"><h2>額度多久會重置一次？</h2>
+<p>多數 AI 服務採用滾動或固定週期的重置方式：有的以數小時為一個時間窗，從你開始使用起算；有的以每週為週期，在固定的時間重置。重點是，重置時間通常不是午夜，也不是你訂閱的日期，而是由各服務自己的規則決定。用完額度後，多數情況下只要等到重置時間，就能繼續使用，不需要額外付費。</p>
+</div></section>
+  <section class="block"><div class="wrap article"><h2>額度用完會發生什麼事？</h2>
+<p>通常你會看到「已達到用量上限」之類的提示，暫時無法繼續送出訊息，或只能改用較基本的模型與功能，直到額度重置。這不代表帳號被停權，訂閱也不會因此取消；只是這個週期的可用量已經用完。詳細差別可看〈<a href="avoid-hitting-ai-limits.html">怎麼避免 Claude／ChatGPT 額度用爆</a>〉。</p>
+</div></section>
+  <section class="block"><div class="wrap article"><h2>怎麼知道自己還剩多少額度？</h2>
+<p>最直接的方法是到各服務的設定或用量頁面查看剩餘量與重置時間；但如果你同時訂閱好幾家，就要逐一打開每個服務慢慢查。《額度雷達》是 iOS 與 Android 雙平台 App，可以在一個畫面即時監控 Claude、ChatGPT、Grok、Gemini 等 AI 服務的用量與剩餘額度、幾點重置，接近上限時會先提醒你，不用等到被限制才發現。用法可看〈<a href="ai-usage-monitoring.html">AI 工具用量監控方法</a>〉。</p>
+</div></section>
+  <section class="block"><div class="wrap article"><h2>延伸閱讀</h2><div class="related">
+<a href="./">額度雷達首頁：每個 AI 還剩多少，一眼掃完 →</a>
+<a href="avoid-hitting-ai-limits.html">怎麼避免 Claude／ChatGPT 額度用爆 →</a>
+<a href="ai-usage-monitoring.html">AI 工具用量監控方法：同時盯住好幾個 AI 訂閱 →</a>
+</div></div></section>
+  <section class="block alt"><div class="wrap article faq"><h2>常見問題 FAQ</h2>
+<h3>AI 訂閱額度是每個月歸零一次嗎？</h3><p>不一定。多數服務不是以每月為單位，而是用較短的滾動時間窗（例如數小時）或每週週期來重置，實際規則依各服務而定，請以官方顯示的重置時間為準。</p>
+<h3>為什麼我沒送幾則訊息，額度就用掉很多？</h3><p>因為額度通常不是只按訊息則數計算。對話越長、附加檔案越大、使用的模型越進階，單次消耗往往越多，所以訊息數少不代表用量少。</p>
+<h3>額度用完一定要升級方案才能繼續用嗎？</h3><p>不用。最常見的做法就是等額度重置後再繼續使用；升級方案只是取得更高上限的選項之一，也可以先改用其他還有額度的 AI 服務。</p>
+<h3>免費版和付費版都有額度限制嗎？</h3><p>都有。免費版通常上限較低，付費版上限較高，但付費版仍然有上限，只是比較不容易在日常使用中碰到。</p>
+<h3>額度雷達可以幫我查哪些 AI 的額度？</h3><p>額度雷達支援在 iOS 與 Android 上監控 Claude、ChatGPT、Grok、Gemini、DeepSeek 等多個 AI 服務的剩餘額度與重置時間，部分服務仍在測試中，實際支援清單以官網首頁與 App 內顯示為準。</p>
+</div></section>
+
+  <footer>
+    <div class="wrap">
+      <nav>
+        <a href="./">首頁</a>
+        <a href="privacy/">隱私權政策</a>
+        <a href="support/">支援與常見問題</a>
+        <a href="mailto:sonia6891@gmail.com">聯絡我們</a>
+      </nav>
+      <span>© 2026 <a href="https://pocketjoystudio.com/" rel="noopener">Pocket Joy Studio</a></span>
+    </div>
+  </footer>
+</body>
+</html>
