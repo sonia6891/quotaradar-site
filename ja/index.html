@@ -25,127 +25,317 @@
   <meta name="apple-itunes-app" content="app-id=6836609602">
   <link rel="icon" href="../assets/img/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/v2.css">
 </head>
 <body>
-  <header class="top">
+  <header class="top" id="top">
     <div class="wrap">
-      <a class="brand" href="./"><img src="../assets/img/icon-192.png" alt="" width="34" height="34">QuotaRadar</a>
-      <nav class="langs" aria-label="Language"><a href="../" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh">繁中</a><a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-hans">简中</a><a href="../en/" hreflang="en" lang="en" data-lang="en">EN</a><a href="./" hreflang="ja" lang="ja" data-lang="ja" aria-current="page">日本語</a><a href="../ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></nav>
+      <a class="brand" href="./"><img src="../assets/img/icon-192.png" alt="" width="38" height="38"><span>QuotaRadar</span></a>
+      <nav class="nav" aria-label="メインメニュー">
+        <a href="features.html">機能</a>
+        <a href="#plans">価格</a>
+        <a href="#faq">よくある質問</a>
+      </nav>
+      <details class="langs">
+        <summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 2.8c2.6 2.6 3.8 5.7 3.8 9.2s-1.2 6.6-3.8 9.2c-2.6-2.6-3.8-5.7-3.8-9.2S9.4 5.4 12 2.8z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>日本語</summary>
+        <nav class="menu" aria-label="Language"><a href="../" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh">繁體中文</a><a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-hans">简体中文</a><a href="../en/" hreflang="en" lang="en" data-lang="en">English</a><a href="../ja/" hreflang="ja" lang="ja" data-lang="ja" aria-current="page">日本語</a><a href="../ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></nav>
+      </details>
+      <a class="btn red" href="#download">3日間無料で試す</a>
     </div>
   </header>
 
+  <main>
   <section class="hero">
     <div class="wrap">
       <div>
-        <span class="pill">QuotaRadar・AI残量チェッカー</span>
+        <span class="pill"><i>📡</i>QuotaRadar・AI残量チェッカー</span>
         <h1>AIの残り枠を、<em>ひと目で</em></h1>
-        <p class="lead">ホーム画面、ロック画面、ダイナミックアイランド、Apple Watchで確認。使い切る前にお知らせし、今どのAIを使うべきかも教えてくれます。</p>
+        <p class="lede">ホーム画面、ロック画面、ダイナミックアイランド、Apple Watchで確認。使い切る前にお知らせし、今どのAIを使うべきかも教えてくれます。</p>
         <div class="cta">
         <a class="store" href="https://apps.apple.com/app/id6836609602" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>ダウンロード</small><b>App Store</b></span></a>
-        <a class="store soon" href="https://play.google.com/store/apps/details?id=com.quotaradar.app" aria-disabled="true" tabindex="-1" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>ダウンロード</small><b>Google Play</b></span><span class="tag">近日公開</span></a>
+        <a class="store" href="https://play.google.com/store/apps/details?id=com.quotaradar.app" rel="noopener" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>ダウンロード</small><b>Google Play</b></span></a>
         </div>
+        <ul class="note">
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>最初の3日間は全機能無料</li>
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>会員登録は不要</li>
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>iPhone・Android</li>
+        </ul>
+        <p class="jump"><a href="#all">どんな機能があるか見る ↓</a></p>
       </div>
-      <div class="phone"><img src="../assets/img/hero-ja.jpg" alt="ひと目でわかる" width="640" height="1320"></div>
+      <div class="stage" aria-hidden="true">
+        <div class="disc"></div>
+        <div class="phone"><img src="../assets/img/hero-ja.jpg" alt="" width="640" height="1320"></div>
+        <div class="sticker s1"><b>⏱️</b>リセットまで自動でカウントダウン</div>
+        <div class="sticker s2"><b>📈</b>いつ使い切るか計算</div>
+        <div class="sticker s3"><b>🔔</b>残り20%でお知らせ</div>
+      </div>
     </div>
   </section>
 
-  <section class="block" id="about">
+  <div class="who">
     <div class="wrap">
-      <h2>QuotaRadarとは？</h2>
-      <p class="sub">各AIの利用上限を見張るアプリです。毎回サイトを開いて確認する必要も、会話の途中で突然止められることもありません。</p>
-      <ol class="steps">
-        <li><b>いつものアカウントでログイン</b>アプリの中で各AIの公式ログインページを開くだけ。新しい会員登録は不要です。</li>
-        <li><b>残り枠が自動で表示</b>各AIの残りとリセット時刻を、ひとつの画面で。</li>
-        <li><b>使い切る前にお知らせ</b>今のペースでいつ上限に達するかを計算し、切り替えどきを教えます。</li>
-      </ol>
+      <span>毎日AIを使う人のためのアプリ</span>
+      <ul><li>AIとチャット</li><li>AIでプログラミング</li><li>複数のAIを契約中</li><li>仕事用と個人用のアカウント</li></ul>
+    </div>
+  </div>
+
+  <section class="block night" id="all">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>どんなことができる？</h2>
+        <p>タップすると画面と説明が見られます。</p>
+      </div>
+      <div class="hub reveal">
+        <a href="features.html#overview"><b>📡</b><strong>ひと目でわかる</strong><span>各AIの残り、リセット時刻、今のおすすめ</span></a>
+        <a href="features.html#alerts"><b>🔔</b><strong>使い切る前にお知らせ</strong><span>ペース予測、残りわずか、リセット、障害</span></a>
+        <a href="features.html#widgets"><b>📱</b><strong>ウィジェットとダイナミックアイランド</strong><span>アプリを開かなくても見られる</span></a>
+        <a href="features.html#stats"><b>📊</b><strong>統計と月間レポート</strong><span>7日間の統計、毎日のカレンダー、月間レポート</span></a>
+        <a href="features.html#watch"><b>⌚</b><strong>Apple WatchとSiri</strong><span>手首で確認、または話しかけるだけ</span></a>
+        <a href="features.html#connect"><b>🔐</b><strong>ログインとプライバシー</strong><span>各AIの公式ページでログイン</span></a>
+        <a href="features.html#services"><b>🧩</b><strong>35のAIサービスに対応</strong><span>Claude、ChatGPT、DeepSeek、Kimi…</span></a>
+        <a href="features.html#looks"><b>🎨</b><strong>3つのデザイン</strong><span>レーダーリング、グラデーション、バッテリー</span></a>
+      </div>
+      <div class="center"><a class="btn red big" href="features.html">すべての機能を見る →</a></div>
     </div>
   </section>
 
-  <section class="block alt" id="features">
+  <section class="block" id="features">
     <div class="wrap">
-      <h2>必要な機能を、<em>シンプルに</em></h2>
-      <div class="features">
-        <div class="feat"><img src="../assets/shots/ja-1-overview.jpg" alt="ひと目でわかる" loading="lazy" width="540" height="1173"><div><h3>ひと目でわかる</h3><p>レーダーリングで各AIの残りとリセット時刻を表示。「今のおすすめ」で使うべきAIがわかります。同じAIで複数アカウントにも対応。</p></div></div>
-        <div class="feat"><img src="../assets/shots/ja-2-pace-alerts.jpg" alt="使い切る前にお知らせ" loading="lazy" width="540" height="1173"><div><h3>使い切る前にお知らせ</h3><p>ペース予測で上限に達する時刻を計算。残り20%と5%で通知（変更可能）、リセットやサービス障害もお知らせします。</p></div></div>
-        <div class="feat"><img src="../assets/shots/ja-3-island-widget.jpg" alt="アプリを開かなくても" loading="lazy" width="540" height="1173"><div><h3>アプリを開かなくても</h3><p>ホーム画面・ロック画面のウィジェットとダイナミックアイランドが、リセットまで自動でカウントダウン。</p></div></div>
-        <div class="feat"><img src="../assets/shots/ja-4-themes.jpg" alt="3つのデザイン" loading="lazy" width="540" height="1173"><div><h3>3つのデザイン</h3><p>レーダーリング、グラデーション、バッテリー。ウィジェットとダイナミックアイランドも一緒に変わります。</p></div></div>
-        <div class="feat"><img src="../assets/shots/ja-5-stats.jpg" alt="7日間の統計" loading="lazy" width="540" height="1173"><div><h3>7日間の統計</h3><p>過去7日間の各AIの使用量、よく使う時間帯、1日あたりの使用量。</p></div></div>
-        <div class="feat"><img src="../assets/shots/ja-6-privacy.jpg" alt="ログイン情報はスマホの中だけ" loading="lazy" width="540" height="1173"><div><h3>ログイン情報はスマホの中だけ</h3><p>各AIの公式ページでログイン。サーバーを通らず、QuotaRadarがパスワードを見ることもありません。</p></div></div>
-        <div class="feat"><img src="../assets/shots/ja-7-watch-siri.jpg" alt="Apple WatchとSiri" loading="lazy" width="540" height="1173"><div><h3>Apple WatchとSiri</h3><p>Apple Watchのアプリとコンプリケーション。「QuotaRadarの残りは」と話しかけると、Siriが読み上げます。</p></div></div>
+      <div class="head reveal">
+        <h2>必要な機能を、シンプルに</h2>
+        <p>毎回サイトを開いて確認する必要も、会話の途中で突然止められることもありません。</p>
+      </div>
+
+      <article class="feat reveal">
+        <div class="shot"><img src="../assets/shots/ja-1-overview.jpg" alt="概要画面：レーダーリングと今のおすすめ" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>📡</b>ひと目でわかる</span>
+          <h3>各AIの残り枠を、<span>ひとつの画面で</span></h3>
+          <ul class="checks">
+            <li>レーダーリングで各AIの残りとリセット時刻を表示</li>
+            <li>「今のおすすめ」で今使うべきAIがわかる</li>
+            <li>同じAIで最大3アカウント。仕事用と個人用を分けて見られます</li>
+          </ul>
+          <a class="more" href="features.html#overview">概要画面の機能をすべて見る →</a>
+        </div>
+      </article>
+
+      <article class="feat flip c2 reveal">
+        <div class="shot"><img src="../assets/shots/ja-2-pace-alerts.jpg" alt="ペース予測と残りわずかの通知" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>🔔</b>使い切る前にお知らせ</span>
+          <h3>いつ使い切る？<span>先に計算します</span></h3>
+          <ul class="checks">
+            <li>ペース予測：今のペースで上限に達する時刻を計算</li>
+            <li>残り20%と5%で通知（変更可能）</li>
+            <li>リセット、サービス障害、ログインの期限切れもお知らせ</li>
+          </ul>
+          <a class="more" href="features.html#alerts">すべての通知を見る →</a>
+        </div>
+      </article>
+
+      <article class="feat c3 reveal">
+        <div class="shot"><img src="../assets/shots/ja-3-island-widget.jpg" alt="ダイナミックアイランドとウィジェット" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>📱</b>ウィジェットとダイナミックアイランド</span>
+          <h3>アプリを開かなくても、<span>すぐわかる</span></h3>
+          <ul class="checks">
+            <li>ホーム画面とロック画面のウィジェットがリセットまで自動でカウントダウン</li>
+            <li>ダイナミックアイランドに残りをリアルタイム表示</li>
+            <li>Androidにもホーム画面ウィジェット</li>
+          </ul>
+          <a class="more" href="features.html#widgets">ウィジェットとダイナミックアイランドを見る →</a>
+        </div>
+      </article>
+
+      <article class="feat flip c4 reveal">
+        <div class="shot"><img src="../assets/shots/ja-5-stats.jpg" alt="7日間の統計" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>📊</b>統計と月間レポート</span>
+          <h3>どのAIに、<span>いつ使っている？</span></h3>
+          <ul class="checks">
+            <li>過去7日間の各AIの使用量と、よく使う時間帯</li>
+            <li>毎日の利用カレンダー。どの日もタップで確認</li>
+            <li>1か月を1枚の画像にまとめた月間レポート。そのままシェアできます</li>
+          </ul>
+          <a class="more" href="features.html#stats">統計とレポートを見る →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block alt" id="extras">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>ほかにも便利な機能</h2>
+      </div>
+      <div class="minis">
+        <a class="mini reveal" href="features.html#looks"><div class="pic"><img src="../assets/shots/ja-4-themes.jpg" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>3つのデザイン</h4><p>レーダーリング、グラデーション、バッテリー。ウィジェットとダイナミックアイランドも一緒に変わります。</p></div></a>
+        <a class="mini reveal" href="features.html#watch"><div class="pic"><img src="../assets/shots/ja-7-watch-siri.jpg" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Apple WatchとSiri</h4><p>コンプリケーションが自動でカウントダウン。「QuotaRadarの残りは」と話しかけると、Siriが読み上げます。</p></div></a>
+        <a class="mini reveal" href="features.html#connect"><div class="pic"><img src="../assets/shots/ja-6-privacy.jpg" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>いつものアカウントでログイン</h4><p>アプリの中で各AIの公式ログインページを開くだけ。新しい会員登録は不要です。</p></div></a>
       </div>
     </div>
   </section>
 
   <section class="block" id="ai">
     <div class="wrap">
-      <h2>対応<em>サービス</em></h2>
-      <p class="sub">同じAIで複数のアカウント（仕事用・個人用など）を登録できます。</p>
-      <ul class="chips">
-        <li>Claude</li>
-        <li>ChatGPT</li>
-        <li>Grok</li>
-        <li>Gemini</li>
-        <li>DeepSeek</li>
-        <li class="beta">Cursor</li>
-        <li class="beta">GitHub Copilot</li>
-        <li class="beta">Kimi</li>
-        <li class="beta">GLM</li>
-        <li class="beta">MiniMax</li>
-        <li class="beta">OpenRouter</li>
-        <li class="beta">Devin</li>
-      </ul>
+      <div class="head reveal">
+        <h2>対応サービス</h2>
+        <p>現在35サービス。同じAIで複数のアカウント（仕事用・個人用など）を登録できます。β はテスト中です。</p>
+      </div>
+      <ul class="chips reveal"><li>Claude</li><li>ChatGPT</li><li>Grok</li><li>Gemini</li><li>DeepSeek</li><li class="beta">Cursor</li><li class="beta">GitHub Copilot</li><li class="beta">Kimi</li><li class="beta">GLM</li><li class="beta">MiniMax</li><li class="beta">OpenRouter</li><li class="beta">Devin</li></ul>
+      <div class="center"><a class="more" href="features.html#services">35サービスすべてを見る →</a></div>
       <p class="fine">β はテスト中のサービスです。QuotaRadarは独立したアプリであり、Anthropic、OpenAI、xAI、Google、Metaとは提携していません。各名称は各社の商標です。残り枠は各サービスが表示する値に基づきます。</p>
     </div>
   </section>
 
-  <section class="block alt" id="plans">
+  <section class="block alt" id="diff">
     <div class="wrap">
-      <h2>無料版と<em>完全版</em></h2>
-      <div class="plans">
-        <div class="plan"><h3>無料版</h3><div class="price">無料</div><p class="note">会員登録も広告もなし</p><ul><li>AIは3つまで</li><li>各AIの残り枠とリセットのカウントダウン</li><li>ウィジェット</li><li>リセット通知</li><li>レーダーのデザイン</li></ul></div>
-        <div class="plan pro"><h3>完全版</h3><div class="price">買い切り</div><p class="note">ずっと使える・サブスクなし</p><ul><li>AIの数は無制限</li><li>今のおすすめ</li><li>ペース予測：いつ使い切るか</li><li>残りわずか・障害の通知</li><li>7日間の統計とよく使う時間帯</li><li>すべてのデザイン</li><li>同じAIで複数のアカウント</li></ul></div>
+      <div class="head reveal">
+        <h2>QuotaRadarのちがい</h2>
+        <p>残りの％を見せるだけではありません。</p>
       </div>
-      <p class="fine">アプリを初めて開いた日から3日間、完全版を無料で試せます。価格はお住まいの地域のApp Storeに表示される金額です。アプリ内で購入できます。</p>
+      <div class="diff reveal">
+        <div><b>🧩</b><strong>35のAIサービスをひとつに</strong><span>チャットやコーディングのツールに加え、DeepSeek、Kimi、GLM、MiniMaxなど中国のAIにも対応（うち30はテスト中）。</span></div>
+        <div><b>👥</b><strong>同じAIで最大3アカウント</strong><span>仕事用と個人用を分けて管理できます。</span></div>
+        <div><b>📈</b><strong>計算までしてくれる</strong><span>いつ使い切るかを計算し、どのAIに切り替えるべきかも教えます。</span></div>
+        <div><b>🔔</b><strong>必要なときだけ通知</strong><span>残りわずか、リセット、障害、ログインの期限切れ。0時から7時までは通知しません。</span></div>
+        <div><b>⌚</b><strong>スマホでも手首でも</strong><span>ウィジェット、ダイナミックアイランド、Apple Watch、Siri。Androidにはホーム画面ウィジェット。</span></div>
+        <div><b>💳</b><strong>買い切り</strong><span>会員登録なし、広告なし、サブスクなし。</span></div>
+      </div>
     </div>
   </section>
 
-  <section class="block" id="privacy">
+  <section class="block" id="plans">
     <div class="wrap">
-      <h2>ログイン情報は<em>スマホの中だけ</em></h2>
-      <div class="trust"><div><span>🙅</span>会員登録は不要</div><div><span>🔐</span>各AIの公式ページでログイン。パスワードは見えません</div><div><span>📱</span>ログインと使用量はスマホの中だけ。サーバーを通りません</div><div><span>🚫</span>アプリ内広告なし</div></div>
-      <p class="more"><a href="../privacy/">プライバシーポリシー（繁体字中国語／英語） →</a></p>
+      <div class="head reveal">
+        <h2>3日間無料で試して、気に入ったら買い切りで</h2>
+        <p>最初の3日間は、すべての機能を無料で使えます。</p>
+      </div>
+      <div class="plans two">
+        <div class="plan reveal">
+          <h3>3日間の無料体験</h3>
+          <div class="price">無料</div>
+          <p class="sub">アプリで「3日間の無料体験を始める」をタップ</p>
+          <ul class="checks">
+            <li>すべての機能が使える</li>
+            <li>体験が終わっても自動で請求されません</li>
+            <li>3日後、アプリ・ウィジェット・ダイナミックアイランド・通知はロックされます</li>
+          </ul>
+          <a class="btn ghost" href="#download">無料で試す</a>
+        </div>
+        <div class="plan best reveal">
+          <span class="flag">サブスクなし</span>
+          <h3>完全版</h3>
+          <div class="price word">買い切り</div>
+          <p class="sub">一度の購入で、ずっと使える</p>
+          <ul class="checks">
+            <li>各AIの残り枠、リセットのカウントダウン、ウィジェット、ダイナミックアイランド</li>
+            <li>今のおすすめ、ペース予測、残りわずか・障害の通知</li>
+            <li>7日間の統計、毎日のカレンダー、月間レポート、プラン診断</li>
+            <li>すべてのデザイン、同じAIで複数のアカウント</li>
+          </ul>
+          <a class="btn red" href="#download">ダウンロード</a>
+        </div>
+      </div>
+      <p class="fine">価格はお住まいの地域のApp StoreまたはGoogle Playに表示される金額です。アプリ内で購入できます。無料版はありません。購入しない場合、体験期間のあとはロックされたままです。</p>
     </div>
   </section>
 
-  <section class="block end" id="download">
+  <section class="block alt" id="privacy">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>ログイン情報はスマホの中だけ</h2>
+      </div>
+      <div class="trust reveal">
+        <div><b>🙅</b><strong>会員登録は不要</strong><span>アプリを開いて、AIをつなぐだけ。</span></div>
+        <div><b>🔐</b><strong>各AIの公式ページでログイン</strong><span>QuotaRadarがパスワードを見ることはありません。</span></div>
+        <div><b>📱</b><strong>ログインと使用量はスマホの中だけ</strong><span>私たちのサーバーを通りません。</span></div>
+        <div><b>🚫</b><strong>アプリ内広告なし</strong><span>データを売ることもありません。</span></div>
+      </div>
+      <p class="fine">アプリにはMetaの広告効果測定SDKが含まれ、匿名の利用統計を送信します。どちらにもAIのアカウント、ログイン情報、使用量は含まれません。詳しくはプライバシーポリシーをご覧ください。</p>
+      <div class="center"><a class="more" href="../privacy/">プライバシーポリシー（繁体字中国語／英語） →</a></div>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>よくある質問</h2>
+      </div>
+      <div class="faq reveal">
+        <details><summary>無料体験にお金はかかりますか？</summary><p>かかりません。最初の3日間はすべての機能が無料で、体験が終わっても自動で請求されることはありません。</p></details>
+        <details><summary>体験が終わったらどうなりますか？</summary><p>無料版はありません。3日後、アプリ・ウィジェット・ダイナミックアイランド・通知がロックされます。完全版を一度購入すれば、すべての機能をずっと使えます。サブスクではありません。</p></details>
+        <details><summary>どのAIに対応していますか？</summary><p>現在35サービスです。Claude、ChatGPT、Grok、Gemini、DeepSeekのほか、Cursor、GitHub Copilot、Kimi、GLM、MiniMax、Perplexityなど30サービスがβ（テスト中）です。一覧は<a href="features.html#services">機能ページ</a>にあります。</p></details>
+        <details><summary>使用量はどうやって読み取るの？安全ですか？</summary><p>アプリの中で各AIの公式ログインページを開き、いつものアカウントでログインします。ログイン情報と使用量はスマホの中だけに保存され、私たちのサーバーを通りません。QuotaRadarがパスワードを見ることもありません。APIキーでつなぐサービス（DeepSeek、Kimiなど）は、キーをこのスマホのキーチェーンに保存し、そのサービスにだけ送ります。</p></details>
+        <details><summary>Androidでも使えますか？</summary><p>はい、Google Playで配信しています。Androidにはホーム画面ウィジェットがあります。ダイナミックアイランド、ロック画面ウィジェット、Apple Watch、SiriはiPhoneのみです。</p></details>
+        <details><summary>スマホを買い替えたら、また購入が必要？</summary><p>必要ありません。同じApple IDまたはGoogleアカウントで、アプリの「購入済みの方はこちらで解除」をタップしてください。</p></details>
+      </div>
+      <div class="center"><a class="more" href="../support/">サポートページでほかの質問を見る →</a></div>
+    </div>
+  </section>
+
+  <section class="end" id="download">
     <div class="wrap">
       <img class="icon" src="../assets/img/icon-192.png" alt="" width="96" height="96">
-      <h2>AIの残り枠を、<em>ひと目で</em></h2>
-      <p class="sub">iPhone、iPad、Apple Watchに対応。Android版は近日公開です。</p>
+      <h2>AIの残り枠を、ひと目で</h2>
+      <p>最初の3日間は全機能無料。体験が終わっても自動で請求されません。</p>
       <div class="cta">
         <a class="store" href="https://apps.apple.com/app/id6836609602" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>ダウンロード</small><b>App Store</b></span></a>
-        <a class="store soon" href="https://play.google.com/store/apps/details?id=com.quotaradar.app" aria-disabled="true" tabindex="-1" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>ダウンロード</small><b>Google Play</b></span><span class="tag">近日公開</span></a>
+        <a class="store" href="https://play.google.com/store/apps/details?id=com.quotaradar.app" rel="noopener" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>ダウンロード</small><b>Google Play</b></span></a>
       </div>
-      <p class="contact">ご質問やご意見は<a href="../support/">サポートページ</a>、またはメール <a href="mailto:sonia6891@gmail.com">sonia6891@gmail.com</a> へ。</p>
+      <p class="fine">ご質問やご意見は<a href="../support/">サポートページ</a>、またはメール <a href="mailto:sonia6891@gmail.com">sonia6891@gmail.com</a> へ。</p>
     </div>
   </section>
+  </main>
 
   <footer>
     <div class="wrap">
-      <nav>
-        <a href="../privacy/">プライバシーポリシー</a>
-        <a href="../support/">サポート</a>
-        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">利用規約（Apple標準EULA）</a>
-        <a href="mailto:sonia6891@gmail.com">お問い合わせ</a>
-      </nav>
-      <span>© 2026 <a href="https://pocketjoystudio.com/" rel="noopener">Pocket Joy Studio</a></span>
+      <div>
+        <div class="brandf"><img src="../assets/img/icon-192.png" alt="" width="34" height="34">QuotaRadar</div>
+        <p>AIの残り枠を、ひと目で</p>
+      </div>
+      <div><h5>アプリ</h5><a href="features.html">機能</a><a href="#plans">価格</a><a href="#faq">よくある質問</a><a href="features.html#services">対応サービス</a></div>
+      <div><h5>ガイド（中国語）</h5><a href="../ai-usage-quota.html">AIの利用上限とは</a><a href="../avoid-hitting-ai-limits.html">AIの上限に当たらないコツ</a><a href="../ai-usage-monitoring.html">AIの使用量を見張る方法</a></div>
+      <div><h5>サポート</h5><a href="../support/">サポート</a><a href="../privacy/">プライバシーポリシー</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">利用規約（Apple標準EULA）</a><a href="mailto:sonia6891@gmail.com">お問い合わせ</a></div>
+      <div class="copy"><span>QuotaRadarはAnthropic、OpenAI、xAI、Google、Metaとは提携していません。</span><span>© 2026 <a href="https://pocketjoystudio.com/" rel="noopener">Pocket Joy Studio</a></span></div>
     </div>
   </footer>
+
+  <div class="dock" id="dock">
+    <img src="../assets/img/icon-192.png" alt="" width="40" height="40">
+    <div><strong>QuotaRadar</strong><span>最初の3日間は全機能無料</span></div>
+    <a class="btn red" id="dockbtn" href="#download">ダウンロード</a>
+  </div>
+
   <script>
-    document.querySelectorAll('[data-lang]').forEach(function (a) {
-      a.addEventListener('click', function () { try { localStorage.setItem('quotaradar-lang', a.getAttribute('data-lang')); } catch (e) {} });
-    });
+    (function () {
+      document.querySelectorAll('[data-lang]').forEach(function (a) {
+        a.addEventListener('click', function () { try { localStorage.setItem('quotaradar-lang', a.getAttribute('data-lang')); } catch (e) {} });
+      });
+      var top = document.getElementById('top'), dock = document.getElementById('dock'), hero = document.querySelector('.hero, .fhero'), end = document.getElementById('download');
+      var ua = navigator.userAgent || '', btn = document.getElementById('dockbtn');
+      var a = document.querySelector('[data-store="apple"]'), p = document.querySelector('[data-store="play"]');
+      if (/iPhone|iPad|iPod/.test(ua) && a) btn.href = a.href; else if (/Android/.test(ua) && p) btn.href = p.href;
+      function onScroll() {
+        var y = window.scrollY;
+        top.classList.toggle('scrolled', y > 8);
+        if (dock && hero && end) {
+          var past = y > hero.offsetHeight - 80, atEnd = end.getBoundingClientRect().top < window.innerHeight;
+          dock.classList.toggle('show', past && !atEnd);
+        }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -8% 0px' });
+        document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+      } else { document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); }); }
+      var chips = document.querySelectorAll('.chipnav a');
+      if (chips.length && 'IntersectionObserver' in window) {
+        var so = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { chips.forEach(function (c) { c.classList.toggle('on', c.getAttribute('href') === '#' + e.target.id); }); } }); }, { rootMargin: '-45% 0px -50% 0px' });
+        document.querySelectorAll('.fsec, #services, #faq').forEach(function (s) { so.observe(s); });
+      }
+    })();
   </script>
 </body>
 </html>
