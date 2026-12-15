@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>QuotaRadar | AI 한도가 얼마나 남았는지 한눈에</title>
-  <meta name="description" content="Claude, ChatGPT, Grok, Gemini 등의 남은 한도와 회복까지 남은 시간을 홈 화면, 잠금 화면, 다이내믹 아일랜드, Apple Watch에서 확인하세요. 다 쓰기 전에 알려 드려요.">
+  <title>QuotaRadar | Claude·ChatGPT 남은 사용량과 한도 초기화 시간을 한눈에</title>
+  <meta name="description" content="Claude, ChatGPT(Codex), Gemini 등의 남은 사용량과 한도 초기화 시간을 홈 화면·잠금 화면 위젯, 다이내믹 아일랜드, Apple Watch에서 한눈에. 다 쓰기 전에 알려 드려요.">
   <meta name="theme-color" content="#070B18">
   <link rel="canonical" href="https://quotaradar.pocketjoystudio.com/ko/">
   <link rel="alternate" hreflang="zh-Hant" href="https://quotaradar.pocketjoystudio.com/">
@@ -15,8 +15,8 @@
   <link rel="alternate" hreflang="x-default" href="https://quotaradar.pocketjoystudio.com/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="QuotaRadar">
-  <meta property="og:title" content="QuotaRadar | AI 한도가 얼마나 남았는지 한눈에">
-  <meta property="og:description" content="Claude, ChatGPT, Grok, Gemini 등의 남은 한도와 회복까지 남은 시간을 홈 화면, 잠금 화면, 다이내믹 아일랜드, Apple Watch에서 확인하세요. 다 쓰기 전에 알려 드려요.">
+  <meta property="og:title" content="QuotaRadar | Claude·ChatGPT 남은 사용량과 한도 초기화 시간을 한눈에">
+  <meta property="og:description" content="Claude, ChatGPT(Codex), Gemini 등의 남은 사용량과 한도 초기화 시간을 홈 화면·잠금 화면 위젯, 다이내믹 아일랜드, Apple Watch에서 한눈에. 다 쓰기 전에 알려 드려요.">
   <meta property="og:image" content="https://quotaradar.pocketjoystudio.com/assets/img/og-ko.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -25,6 +25,130 @@
   <meta name="apple-itunes-app" content="app-id=6836609602">
   <link rel="icon" href="../assets/img/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "QuotaRadar: AI 한도 트래커",
+  "alternateName": "QuotaRadar",
+  "description": "Claude, ChatGPT(Codex), Gemini 등의 남은 사용량과 한도 초기화 시간을 홈 화면·잠금 화면 위젯, 다이내믹 아일랜드, Apple Watch에서 한눈에. 다 쓰기 전에 알려 드려요.",
+  "operatingSystem": "iOS, Android",
+  "applicationCategory": "UtilitiesApplication",
+  "inLanguage": "ko",
+  "url": "https://quotaradar.pocketjoystudio.com/ko/",
+  "image": "https://quotaradar.pocketjoystudio.com/assets/img/icon-192.png",
+  "screenshot": "https://quotaradar.pocketjoystudio.com/assets/shots/ko-1-overview.jpg",
+  "downloadUrl": [
+    "https://apps.apple.com/app/id6836609602",
+    "https://play.google.com/store/apps/details?id=com.quotaradar.app"
+  ],
+  "sameAs": [
+    "https://apps.apple.com/app/id6836609602",
+    "https://play.google.com/store/apps/details?id=com.quotaradar.app"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Pocket Joy Studio",
+    "url": "https://pocketjoystudio.com/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "클로드(Claude) 한도는 언제 초기화되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Claude에는 5시간 한도와 주간 한도가 있고, 한도마다 초기화 시간이 달라요. QuotaRadar는 각각 언제 초기화되는지 보여 주고 위젯에서 자동으로 카운트다운해서, 사용량 페이지를 계속 열어 볼 필요가 없어요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Claude나 Gemini 남은 사용량은 어떻게 확인하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "QuotaRadar에서 계정을 연결하면 한도별 남은 양과 초기화 시간을 한 화면에서 볼 수 있어요. 홈 화면·잠금 화면 위젯과 Apple Watch에서도 보여요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Codex(코덱스) 사용량도 볼 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. ChatGPT 계정을 연결하면 Codex의 5시간 한도와 주간 한도, 각각의 초기화 시간을 보여 줘요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Claude Code 사용량도 포함되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. Claude Code는 Claude와 같은 5시간·주간 한도를 쓰기 때문에, QuotaRadar에 보이는 Claude 한도에 둘 다 들어 있어요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "아이폰 위젯으로 남은 한도를 볼 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 홈 화면·잠금 화면 위젯, 다이내믹 아일랜드, Apple Watch 컴플리케이션에서 초기화까지 알아서 카운트다운해요. Android에는 홈 화면 위젯이 있어요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "다 쓰기 전에 알려 주나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 지금 속도로 언제 다 쓰는지 계산하고, 20%·5% 남았을 때 알려 줘요(직접 바꿀 수 있어요). 한도가 초기화되면 그때도 알려 줘요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "어떤 AI를 지원하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "현재 35개예요. Claude, ChatGPT, Grok, Gemini, DeepSeek 외에 Cursor, GitHub Copilot, Kimi, GLM, MiniMax, Perplexity 등 30개가 β(테스트 중)예요. 전체 목록은 기능 페이지에 있어요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "사용량은 어떻게 읽나요? 안전한가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "앱 안에서 각 AI의 공식 로그인 페이지를 열고 평소 계정으로 로그인해요. 로그인 정보와 사용량은 휴대폰에만 있고 저희 서버를 거치지 않으며, QuotaRadar는 비밀번호를 볼 수 없어요. API 키로 연결하는 서비스(DeepSeek, Kimi 등)는 키를 이 휴대폰의 키체인에 저장하고 그 서비스에만 보내요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "가격은 어떻게 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "처음 3일 동안 모든 기능이 무료이고, 체험이 끝나도 자동 결제되지 않아요. 그 후에는 정식 버전을 한 번 구매하면 계속 쓸 수 있어요. 구독이 아니에요. 무료 버전은 없어서, 구매하지 않으면 3일 후 잠겨요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Android에서도 쓸 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네, Google Play에 있어요. Android에는 홈 화면 위젯이 있고, 다이내믹 아일랜드, 잠금 화면 위젯, Apple Watch, Siri는 iPhone 전용이에요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "휴대폰을 바꾸면 다시 사야 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. 같은 Apple ID나 Google 계정으로 앱에서 \"이미 구매했나요? 여기서 잠금 해제\"를 누르세요."
+      }
+    }
+  ]
+}
+  </script>
   <link rel="stylesheet" href="../assets/v2.css">
 </head>
 <body>
@@ -50,7 +174,7 @@
       <div>
         <span class="pill"><i>📡</i>QuotaRadar · AI 한도 트래커</span>
         <h1>AI 한도가 얼마나 남았는지 <em>한눈에</em></h1>
-        <p class="lede">홈 화면, 잠금 화면, 다이내믹 아일랜드, Apple Watch에서 바로 확인하세요. 다 쓰기 전에 알려 주고, 지금 어떤 AI를 쓰면 좋을지도 알려 줘요.</p>
+        <p class="lede">Claude, ChatGPT, Gemini 등의 남은 사용량과 초기화 시간을 홈 화면, 잠금 화면, 다이내믹 아일랜드, Apple Watch에서 바로 확인하세요. 다 쓰기 전에 알려 주고, 지금 어떤 AI를 쓰면 좋을지도 알려 줘요.</p>
         <div class="cta">
         <a class="store" href="https://apps.apple.com/app/id6836609602" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>다운로드</small><b>App Store</b></span></a>
         <a class="store" href="https://play.google.com/store/apps/details?id=com.quotaradar.app" rel="noopener" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>다운로드</small><b>Google Play</b></span></a>
@@ -107,7 +231,7 @@
       </div>
 
       <article class="feat reveal">
-        <div class="shot"><img src="../assets/shots/ko-1-overview.jpg" alt="개요 화면: 레이더 링과 지금 추천" width="540" height="1173" loading="lazy"></div>
+        <div class="shot"><img src="../assets/shots/ko-1-overview.jpg" alt="개요 화면: Claude·ChatGPT·Grok 남은 한도와 초기화 시간, 지금 추천" width="540" height="1173" loading="lazy"></div>
         <div>
           <span class="tag"><b>📡</b>한눈에</span>
           <h3>AI별 남은 한도를 <span>한 화면에서</span></h3>
@@ -121,7 +245,7 @@
       </article>
 
       <article class="feat flip c2 reveal">
-        <div class="shot"><img src="../assets/shots/ko-2-pace-alerts.jpg" alt="속도 예측과 부족 알림" width="540" height="1173" loading="lazy"></div>
+        <div class="shot"><img src="../assets/shots/ko-2-pace-alerts.jpg" alt="속도 예측: 지금 속도로 다 쓰는 시간과 부족 알림" width="540" height="1173" loading="lazy"></div>
         <div>
           <span class="tag"><b>🔔</b>다 쓰기 전에 알림</span>
           <h3>언제 다 쓸까? <span>미리 계산해 줘요</span></h3>
@@ -135,7 +259,7 @@
       </article>
 
       <article class="feat c3 reveal">
-        <div class="shot"><img src="../assets/shots/ko-3-island-widget.jpg" alt="다이내믹 아일랜드와 위젯" width="540" height="1173" loading="lazy"></div>
+        <div class="shot"><img src="../assets/shots/ko-3-island-widget.jpg" alt="다이내믹 아일랜드와 위젯에서 Claude 5시간 한도 초기화까지 카운트다운" width="540" height="1173" loading="lazy"></div>
         <div>
           <span class="tag"><b>📱</b>위젯과 다이내믹 아일랜드</span>
           <h3>앱을 열지 않아도 <span>바로 보여요</span></h3>
@@ -149,7 +273,7 @@
       </article>
 
       <article class="feat flip c4 reveal">
-        <div class="shot"><img src="../assets/shots/ko-5-stats.jpg" alt="7일 통계" width="540" height="1173" loading="lazy"></div>
+        <div class="shot"><img src="../assets/shots/ko-5-stats.jpg" alt="AI별 7일 사용량 통계" width="540" height="1173" loading="lazy"></div>
         <div>
           <span class="tag"><b>📊</b>통계와 월간 리포트</span>
           <h3>어떤 AI에, <span>언제 많이 쓰는지</span></h3>
@@ -171,8 +295,8 @@
       </div>
       <div class="minis">
         <a class="mini reveal" href="features.html#looks"><div class="pic"><img src="../assets/shots/ko-4-themes.jpg" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>세 가지 디자인</h4><p>레이더 링, 그라데이션, 배터리. 위젯과 다이내믹 아일랜드도 함께 바뀌어요.</p></div></a>
-        <a class="mini reveal" href="features.html#watch"><div class="pic"><img src="../assets/shots/ko-7-watch-siri.jpg" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Apple Watch와 Siri</h4><p>컴플리케이션이 알아서 카운트다운해요. "QuotaRadar 얼마 남았어"라고 말하면 Siri가 읽어 줘요.</p></div></a>
-        <a class="mini reveal" href="features.html#connect"><div class="pic"><img src="../assets/shots/ko-6-privacy.jpg" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>평소 계정으로 로그인</h4><p>앱 안에서 각 AI의 공식 로그인 페이지를 열면 끝. 따로 가입할 필요 없어요.</p></div></a>
+        <a class="mini reveal" href="features.html#watch"><div class="pic"><img src="../assets/shots/ko-7-watch-siri.jpg" alt="Apple Watch 컴플리케이션과 Siri로 남은 한도 확인" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Apple Watch와 Siri</h4><p>컴플리케이션이 알아서 카운트다운해요. "QuotaRadar 얼마 남았어"라고 말하면 Siri가 읽어 줘요.</p></div></a>
+        <a class="mini reveal" href="features.html#connect"><div class="pic"><img src="../assets/shots/ko-6-privacy.jpg" alt="앱 안에서 각 AI의 공식 로그인 페이지로 연결하는 화면" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>평소 계정으로 로그인</h4><p>앱 안에서 각 AI의 공식 로그인 페이지를 열면 끝. 따로 가입할 필요 없어요.</p></div></a>
       </div>
     </div>
   </section>
@@ -264,10 +388,15 @@
         <h2>자주 묻는 질문</h2>
       </div>
       <div class="faq reveal">
-        <details><summary>무료 체험에 비용이 드나요?</summary><p>아니요. 처음 3일 동안 모든 기능이 무료이고, 체험이 끝나도 자동 결제되지 않아요.</p></details>
-        <details><summary>체험이 끝나면 어떻게 되나요?</summary><p>무료 버전은 없어요. 3일 후 앱, 위젯, 다이내믹 아일랜드, 알림이 잠겨요. 정식 버전을 한 번 구매하면 모든 기능을 계속 쓸 수 있어요. 구독이 아니에요.</p></details>
+        <details><summary>클로드(Claude) 한도는 언제 초기화되나요?</summary><p>Claude에는 5시간 한도와 주간 한도가 있고, 한도마다 초기화 시간이 달라요. QuotaRadar는 각각 언제 초기화되는지 보여 주고 위젯에서 자동으로 카운트다운해서, 사용량 페이지를 계속 열어 볼 필요가 없어요.</p></details>
+        <details><summary>Claude나 Gemini 남은 사용량은 어떻게 확인하나요?</summary><p>QuotaRadar에서 계정을 연결하면 한도별 남은 양과 초기화 시간을 한 화면에서 볼 수 있어요. 홈 화면·잠금 화면 위젯과 Apple Watch에서도 보여요.</p></details>
+        <details><summary>Codex(코덱스) 사용량도 볼 수 있나요?</summary><p>네. ChatGPT 계정을 연결하면 Codex의 5시간 한도와 주간 한도, 각각의 초기화 시간을 보여 줘요.</p></details>
+        <details><summary>Claude Code 사용량도 포함되나요?</summary><p>네. Claude Code는 Claude와 같은 5시간·주간 한도를 쓰기 때문에, QuotaRadar에 보이는 Claude 한도에 둘 다 들어 있어요.</p></details>
+        <details><summary>아이폰 위젯으로 남은 한도를 볼 수 있나요?</summary><p>네. 홈 화면·잠금 화면 위젯, 다이내믹 아일랜드, Apple Watch 컴플리케이션에서 초기화까지 알아서 카운트다운해요. Android에는 홈 화면 위젯이 있어요.</p></details>
+        <details><summary>다 쓰기 전에 알려 주나요?</summary><p>네. 지금 속도로 언제 다 쓰는지 계산하고, 20%·5% 남았을 때 알려 줘요(직접 바꿀 수 있어요). 한도가 초기화되면 그때도 알려 줘요.</p></details>
         <details><summary>어떤 AI를 지원하나요?</summary><p>현재 35개예요. Claude, ChatGPT, Grok, Gemini, DeepSeek 외에 Cursor, GitHub Copilot, Kimi, GLM, MiniMax, Perplexity 등 30개가 β(테스트 중)예요. 전체 목록은 <a href="features.html#services">기능 페이지</a>에 있어요.</p></details>
         <details><summary>사용량은 어떻게 읽나요? 안전한가요?</summary><p>앱 안에서 각 AI의 공식 로그인 페이지를 열고 평소 계정으로 로그인해요. 로그인 정보와 사용량은 휴대폰에만 있고 저희 서버를 거치지 않으며, QuotaRadar는 비밀번호를 볼 수 없어요. API 키로 연결하는 서비스(DeepSeek, Kimi 등)는 키를 이 휴대폰의 키체인에 저장하고 그 서비스에만 보내요.</p></details>
+        <details><summary>가격은 어떻게 되나요?</summary><p>처음 3일 동안 모든 기능이 무료이고, 체험이 끝나도 자동 결제되지 않아요. 그 후에는 정식 버전을 한 번 구매하면 계속 쓸 수 있어요. 구독이 아니에요. 무료 버전은 없어서, 구매하지 않으면 3일 후 잠겨요.</p></details>
         <details><summary>Android에서도 쓸 수 있나요?</summary><p>네, Google Play에 있어요. Android에는 홈 화면 위젯이 있고, 다이내믹 아일랜드, 잠금 화면 위젯, Apple Watch, Siri는 iPhone 전용이에요.</p></details>
         <details><summary>휴대폰을 바꾸면 다시 사야 하나요?</summary><p>아니요. 같은 Apple ID나 Google 계정으로 앱에서 "이미 구매했나요? 여기서 잠금 해제"를 누르세요.</p></details>
       </div>

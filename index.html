@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>額度雷達 QuotaRadar：Claude、ChatGPT AI 用量監控</title>
-  <meta name="description" content="Claude、ChatGPT、Grok、Gemini 等 AI 還剩多少額度、幾點恢復，桌面小工具、鎖定畫面、動態島和 Apple Watch 一眼看完。快用完先提醒你。">
+  <title>額度雷達｜Claude、ChatGPT 額度還剩多少、幾點重置</title>
+  <meta name="description" content="Claude、ChatGPT、Gemini 等 AI 還剩多少額度、幾點重置，桌面小工具、鎖定畫面、動態島和 Apple Watch 一眼看完，快用完先提醒。前 3 天免費，之後一次買斷。">
   <meta name="theme-color" content="#070B18">
   <link rel="canonical" href="https://quotaradar.pocketjoystudio.com/">
   <link rel="alternate" hreflang="zh-Hant" href="https://quotaradar.pocketjoystudio.com/">
@@ -15,8 +15,8 @@
   <link rel="alternate" hreflang="x-default" href="https://quotaradar.pocketjoystudio.com/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="額度雷達">
-  <meta property="og:title" content="額度雷達 QuotaRadar：Claude、ChatGPT AI 用量監控">
-  <meta property="og:description" content="Claude、ChatGPT、Grok、Gemini 等 AI 還剩多少額度、幾點恢復，桌面小工具、鎖定畫面、動態島和 Apple Watch 一眼看完。快用完先提醒你。">
+  <meta property="og:title" content="額度雷達｜Claude、ChatGPT 額度還剩多少、幾點重置">
+  <meta property="og:description" content="Claude、ChatGPT、Gemini 等 AI 還剩多少額度、幾點重置，桌面小工具、鎖定畫面、動態島和 Apple Watch 一眼看完，快用完先提醒。前 3 天免費，之後一次買斷。">
   <meta property="og:image" content="https://quotaradar.pocketjoystudio.com/assets/img/og-zh.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -25,6 +25,136 @@
   <meta name="apple-itunes-app" content="app-id=6836609602">
   <link rel="icon" href="assets/img/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "額度雷達 – AI 額度一眼看",
+  "alternateName": "額度雷達",
+  "description": "Claude、ChatGPT、Gemini 等 AI 還剩多少額度、幾點重置，桌面小工具、鎖定畫面、動態島和 Apple Watch 一眼看完，快用完先提醒。前 3 天免費，之後一次買斷。",
+  "operatingSystem": "iOS, Android",
+  "applicationCategory": "UtilitiesApplication",
+  "inLanguage": "zh-Hant",
+  "url": "https://quotaradar.pocketjoystudio.com/",
+  "image": "https://quotaradar.pocketjoystudio.com/assets/img/icon-192.png",
+  "screenshot": "https://quotaradar.pocketjoystudio.com/assets/shots/zh-1-overview.jpg",
+  "downloadUrl": [
+    "https://apps.apple.com/tw/app/%E9%A1%8D%E5%BA%A6%E9%9B%B7%E9%81%94-ai-%E9%A1%8D%E5%BA%A6%E4%B8%80%E7%9C%BC%E7%9C%8B/id6836609602",
+    "https://play.google.com/store/apps/details?id=com.quotaradar.app"
+  ],
+  "sameAs": [
+    "https://apps.apple.com/tw/app/%E9%A1%8D%E5%BA%A6%E9%9B%B7%E9%81%94-ai-%E9%A1%8D%E5%BA%A6%E4%B8%80%E7%9C%BC%E7%9C%8B/id6836609602",
+    "https://play.google.com/store/apps/details?id=com.quotaradar.app"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Pocket Joy Studio",
+    "url": "https://pocketjoystudio.com/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "199",
+    "priceCurrency": "TWD",
+    "description": "一次買斷完整版，前 3 天免費試用"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Claude 額度用完，多久會恢復？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Claude 有 5 小時額度和每週額度，各有各的重置時間。額度雷達會顯示每一個幾點重置，小工具也會自己倒數，不用一直打開網頁查。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "怎麼看 Claude、Gemini 還剩多少額度？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "在額度雷達連結你的帳號，每個額度還剩多少、幾點重置，一個畫面看完。桌面、鎖定畫面小工具和 Apple Watch 也看得到。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "看得到 Codex 的額度嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可以。連結 ChatGPT 帳號後，會顯示 Codex 的 5 小時和每週額度，還有幾點重置。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Claude Code 的用量也算在裡面嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "算。Claude Code 和 Claude 用的是同一份 5 小時和每週額度，所以額度雷達顯示的 Claude 額度，兩邊用的都包含在內。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "有可以看 AI 額度的小工具嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "有。iPhone 有桌面和鎖定畫面小工具、動態島和 Apple Watch 錶面複雜功能，會自己倒數到重置。Android 有桌面小工具。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "快用完的時候會提醒我嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "會。照你現在的速度算出幾點會用完，剩 20%、5% 時通知你（可以自己調）。額度恢復時也會通知你。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "支援哪些 AI？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "目前 35 家。Claude、ChatGPT、Grok、Gemini、DeepSeek 之外，Cursor、GitHub Copilot、Kimi、GLM、MiniMax、Perplexity 等 30 家標 β，還在測試中。完整清單請看功能總覽。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "額度雷達怎麼讀到我的用量？安全嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "在 App 裡打開各家 AI 自己的登入頁，用你原本的帳號登入。登入資料和用量讀數只存在手機，不經過我們的伺服器，額度雷達看不到你的密碼。用 API 金鑰連結的服務（例如 DeepSeek、Kimi），金鑰只存在這支手機的鑰匙圈，只會送給那一家。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "額度雷達要錢嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "前 3 天全部功能免費，試用結束時不會自動扣款。之後一次買斷完整版（台灣 NT$199）就能永久使用，沒有訂閱。額度雷達沒有免費版，沒買的話 3 天後會鎖住。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Android 可以用嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可以，在 Google Play 下載。Android 有桌面小工具；動態島、鎖定畫面小工具、Apple Watch 和 Siri 只有 iPhone 有。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "換手機要重新買嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不用。用同一個 Apple ID 或 Google 帳號，在 App 裡點「已經買過了？點這裡解鎖」就好。"
+      }
+    }
+  ]
+}
+  </script>
   <link rel="stylesheet" href="assets/v2.css">
   <script>
     // 第一次來、沒選過語言時，照瀏覽器語言轉到簡中、英文、日文或韓文版
@@ -60,7 +190,7 @@
       <div>
         <span class="pill"><i>📡</i>AI 額度一眼看</span>
         <h1>每個 AI 還剩多少<br><em>一眼掃完</em></h1>
-        <p class="lede">幾點恢復、幾點會用完，小工具、動態島、Apple Watch 都看得到。快用完先提醒你，還告訴你現在該用哪一家。</p>
+        <p class="lede">Claude、ChatGPT、Gemini 還剩多少、幾點恢復、幾點會用完，小工具、動態島、Apple Watch 都看得到。快用完先提醒你，還告訴你現在該用哪一家。</p>
         <div class="cta">
         <a class="store" href="https://apps.apple.com/tw/app/%E9%A1%8D%E5%BA%A6%E9%9B%B7%E9%81%94-ai-%E9%A1%8D%E5%BA%A6%E4%B8%80%E7%9C%BC%E7%9C%8B/id6836609602" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>下載</small><b>App Store</b></span></a>
         <a class="store" href="https://play.google.com/store/apps/details?id=com.quotaradar.app" rel="noopener" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>下載</small><b>Google Play</b></span></a>
@@ -117,7 +247,7 @@
       </div>
 
       <article class="feat reveal">
-        <div class="shot"><img src="assets/shots/zh-1-overview.jpg" alt="總覽畫面：雷達環與現在推薦" width="540" height="1173" loading="lazy"></div>
+        <div class="shot"><img src="assets/shots/zh-1-overview.jpg" alt="總覽畫面：Claude、ChatGPT、Grok 還剩多少、幾點重置，和現在推薦" width="540" height="1173" loading="lazy"></div>
         <div>
           <span class="tag"><b>📡</b>一眼看完</span>
           <h3>每家還剩多少，<br><span>一個畫面看完</span></h3>
@@ -131,7 +261,7 @@
       </article>
 
       <article class="feat flip c2 reveal">
-        <div class="shot"><img src="assets/shots/zh-2-pace-alerts.jpg" alt="用量預測與快用完通知" width="540" height="1173" loading="lazy"></div>
+        <div class="shot"><img src="assets/shots/zh-2-pace-alerts.jpg" alt="用量預測：照現在的速度幾點會用完，和快用完通知" width="540" height="1173" loading="lazy"></div>
         <div>
           <span class="tag"><b>🔔</b>快用完先提醒</span>
           <h3>幾點會用完？<br><span>先算給你看</span></h3>
@@ -145,7 +275,7 @@
       </article>
 
       <article class="feat c3 reveal">
-        <div class="shot"><img src="assets/shots/zh-3-island-widget.jpg" alt="動態島與桌面小工具" width="540" height="1173" loading="lazy"></div>
+        <div class="shot"><img src="assets/shots/zh-3-island-widget.jpg" alt="動態島和桌面小工具，倒數 Claude 5 小時額度幾點重置" width="540" height="1173" loading="lazy"></div>
         <div>
           <span class="tag"><b>📱</b>小工具與動態島</span>
           <h3>不用打開 App，<br><span>也看得到</span></h3>
@@ -159,7 +289,7 @@
       </article>
 
       <article class="feat flip c4 reveal">
-        <div class="shot"><img src="assets/shots/zh-5-stats.jpg" alt="7 天統計畫面" width="540" height="1173" loading="lazy"></div>
+        <div class="shot"><img src="assets/shots/zh-5-stats.jpg" alt="過去 7 天每家 AI 的用量統計" width="540" height="1173" loading="lazy"></div>
         <div>
           <span class="tag"><b>📊</b>統計與月報</span>
           <h3>用在哪一家，<br><span>什麼時候用最兇</span></h3>
@@ -181,8 +311,8 @@
       </div>
       <div class="minis">
         <a class="mini reveal" href="features.html#looks"><div class="pic"><img src="assets/shots/zh-4-themes.jpg" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>三種外觀主題</h4><p>雷達環、漸層大字、電池格，小工具和動態島一起換。</p></div></a>
-        <a class="mini reveal" href="features.html#watch"><div class="pic"><img src="assets/shots/zh-7-watch-siri.jpg" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Apple Watch 和 Siri</h4><p>錶面複雜功能自己倒數；說「額度雷達還剩多少」，Siri 直接唸給你聽。</p></div></a>
-        <a class="mini reveal" href="features.html#connect"><div class="pic"><img src="assets/shots/zh-6-privacy.jpg" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>用原本的帳號登入</h4><p>在 App 裡打開各家 AI 自己的登入頁，不用另外註冊。</p></div></a>
+        <a class="mini reveal" href="features.html#watch"><div class="pic"><img src="assets/shots/zh-7-watch-siri.jpg" alt="Apple Watch 錶面和 Siri 告訴你還剩多少" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Apple Watch 和 Siri</h4><p>錶面複雜功能自己倒數；說「額度雷達還剩多少」，Siri 直接唸給你聽。</p></div></a>
+        <a class="mini reveal" href="features.html#connect"><div class="pic"><img src="assets/shots/zh-6-privacy.jpg" alt="在 App 裡用各家 AI 自己的登入頁連結帳號" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>用原本的帳號登入</h4><p>在 App 裡打開各家 AI 自己的登入頁，不用另外註冊。</p></div></a>
       </div>
     </div>
   </section>
@@ -274,10 +404,15 @@
         <h2>常見問題</h2>
       </div>
       <div class="faq reveal">
-        <details><summary>試用要付錢嗎？</summary><p>不用。前 3 天全部功能免費，試用結束時不會收任何費用，也不會自動扣款。</p></details>
-        <details><summary>試用結束後會怎樣？</summary><p>額度雷達沒有免費版。3 天到了，App、小工具、動態島和通知都會鎖住；一次買斷完整版（台灣 NT$199）就能永久使用，沒有訂閱。</p></details>
+        <details><summary>Claude 額度用完，多久會恢復？</summary><p>Claude 有 5 小時額度和每週額度，各有各的重置時間。額度雷達會顯示每一個幾點重置，小工具也會自己倒數，不用一直打開網頁查。</p></details>
+        <details><summary>怎麼看 Claude、Gemini 還剩多少額度？</summary><p>在額度雷達連結你的帳號，每個額度還剩多少、幾點重置，一個畫面看完。桌面、鎖定畫面小工具和 Apple Watch 也看得到。</p></details>
+        <details><summary>看得到 Codex 的額度嗎？</summary><p>可以。連結 ChatGPT 帳號後，會顯示 Codex 的 5 小時和每週額度，還有幾點重置。</p></details>
+        <details><summary>Claude Code 的用量也算在裡面嗎？</summary><p>算。Claude Code 和 Claude 用的是同一份 5 小時和每週額度，所以額度雷達顯示的 Claude 額度，兩邊用的都包含在內。</p></details>
+        <details><summary>有可以看 AI 額度的小工具嗎？</summary><p>有。iPhone 有桌面和鎖定畫面小工具、動態島和 Apple Watch 錶面複雜功能，會自己倒數到重置。Android 有桌面小工具。</p></details>
+        <details><summary>快用完的時候會提醒我嗎？</summary><p>會。照你現在的速度算出幾點會用完，剩 20%、5% 時通知你（可以自己調）。額度恢復時也會通知你。</p></details>
         <details><summary>支援哪些 AI？</summary><p>目前 35 家。Claude、ChatGPT、Grok、Gemini、DeepSeek 之外，Cursor、GitHub Copilot、Kimi、GLM、MiniMax、Perplexity 等 30 家標 β，還在測試中。完整清單請看<a href="features.html#services">功能總覽</a>。</p></details>
         <details><summary>額度雷達怎麼讀到我的用量？安全嗎？</summary><p>在 App 裡打開各家 AI 自己的登入頁，用你原本的帳號登入。登入資料和用量讀數只存在手機，不經過我們的伺服器，額度雷達看不到你的密碼。用 API 金鑰連結的服務（例如 DeepSeek、Kimi），金鑰只存在這支手機的鑰匙圈，只會送給那一家。</p></details>
+        <details><summary>額度雷達要錢嗎？</summary><p>前 3 天全部功能免費，試用結束時不會自動扣款。之後一次買斷完整版（台灣 NT$199）就能永久使用，沒有訂閱。額度雷達沒有免費版，沒買的話 3 天後會鎖住。</p></details>
         <details><summary>Android 可以用嗎？</summary><p>可以，在 Google Play 下載。Android 有桌面小工具；動態島、鎖定畫面小工具、Apple Watch 和 Siri 只有 iPhone 有。</p></details>
         <details><summary>換手機要重新買嗎？</summary><p>不用。用同一個 Apple ID 或 Google 帳號，在 App 裡點「已經買過了？點這裡解鎖」就好。</p></details>
       </div>

@@ -41,3 +41,5 @@
 - **Google Play**：五個語言的首頁和功能總覽都已經放可以按的 Google Play 按鈕，並寫「iPhone・Android」。如果 Google Play 其實還沒公開，要先把按鈕和這幾句拿掉。
 - App Store 按鈕：繁中連台灣商店、英文連美國商店，簡中／日文／韓文用 `https://apps.apple.com/app/id6836609602`（會自己轉到使用者所在地區）。
 - 改價格、免費額度、試用天數、支援的 AI：照上表找到 App 的新數字，五個語言一起改。
+- 搜尋用的地方也要一起改：五個首頁 `<head>` 裡的兩段 JSON-LD（App 資料、常見問題；常見問題要跟頁面上的問答一字不差，價格 `offers` 只放繁中版）、功能總覽的常見問題 JSON-LD、根目錄的 `llms.txt`（給 AI 搜尋看的 App 簡介）。新增或改網址時，`sitemap.xml` 也要加，首頁和功能總覽要附上五個語言的對照連結。
+- 如果 Google Play 其實還沒公開，首頁 JSON-LD 的 `downloadUrl`／`sameAs` 和 `llms.txt` 裡的 Google Play 也要拿掉。
