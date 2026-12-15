@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>QuotaRadar: AI Limit Tracker | How much AI is left, at a glance</title>
-  <meta name="description" content="See how much Claude, ChatGPT, Grok, Gemini and more you have left, and when it comes back: on your Home Screen, Lock Screen, Dynamic Island and Apple Watch.">
+  <title>QuotaRadar: AI Limit Tracker for Claude, ChatGPT & Gemini</title>
+  <meta name="description" content="See how much Claude, Codex and Gemini usage you have left and when each limit resets. Widgets count down to the reset, and you get an alert before you run out.">
   <meta name="theme-color" content="#070B18">
   <link rel="canonical" href="https://quotaradar.pocketjoystudio.com/en/">
   <link rel="alternate" hreflang="zh-Hant" href="https://quotaradar.pocketjoystudio.com/">
@@ -15,8 +15,8 @@
   <link rel="alternate" hreflang="x-default" href="https://quotaradar.pocketjoystudio.com/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="QuotaRadar">
-  <meta property="og:title" content="QuotaRadar: AI Limit Tracker | How much AI is left, at a glance">
-  <meta property="og:description" content="See how much Claude, ChatGPT, Grok, Gemini and more you have left, and when it comes back: on your Home Screen, Lock Screen, Dynamic Island and Apple Watch.">
+  <meta property="og:title" content="QuotaRadar: AI Limit Tracker for Claude, ChatGPT &amp; Gemini">
+  <meta property="og:description" content="See how much Claude, Codex and Gemini usage you have left and when each limit resets. Widgets count down to the reset, and you get an alert before you run out.">
   <meta property="og:image" content="https://quotaradar.pocketjoystudio.com/assets/img/og-en.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -25,127 +25,446 @@
   <meta name="apple-itunes-app" content="app-id=6836609602">
   <link rel="icon" href="../assets/img/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "QuotaRadar: AI Limit Tracker",
+  "alternateName": "QuotaRadar",
+  "description": "See how much Claude, Codex and Gemini usage you have left and when each limit resets. Widgets count down to the reset, and you get an alert before you run out.",
+  "operatingSystem": "iOS, Android",
+  "applicationCategory": "UtilitiesApplication",
+  "inLanguage": "en",
+  "url": "https://quotaradar.pocketjoystudio.com/en/",
+  "image": "https://quotaradar.pocketjoystudio.com/assets/img/icon-192.png",
+  "screenshot": "https://quotaradar.pocketjoystudio.com/assets/shots/en-1-overview.jpg",
+  "downloadUrl": [
+    "https://apps.apple.com/us/app/quotaradar-ai-limit-tracker/id6836609602",
+    "https://play.google.com/store/apps/details?id=com.quotaradar.app"
+  ],
+  "sameAs": [
+    "https://apps.apple.com/us/app/quotaradar-ai-limit-tracker/id6836609602",
+    "https://play.google.com/store/apps/details?id=com.quotaradar.app"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Pocket Joy Studio",
+    "url": "https://pocketjoystudio.com/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "When does my Claude usage limit reset?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Claude has a 5-hour limit and a weekly limit, and each one resets at its own time. QuotaRadar shows when each one resets, and the widgets count down to it, so you don’t have to keep checking the usage page."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can I check how much Claude or Gemini usage I have left?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Connect your account in QuotaRadar and it shows what’s left on each limit, with its reset time, on one screen. The same numbers show on your Home Screen and Lock Screen widgets and on Apple Watch."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can it track my Codex usage limit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Connect your ChatGPT account and QuotaRadar shows your Codex 5-hour and weekly limits and when they reset."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it include Claude Code usage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Claude Code uses the same 5-hour and weekly limits as your Claude plan, so what QuotaRadar shows for Claude covers both."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there an iPhone widget for AI usage limits?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. QuotaRadar has Home Screen and Lock Screen widgets, the Dynamic Island and Apple Watch complications, and they count down to each reset on their own. On Android there’s a Home Screen widget."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will it warn me before I hit the limit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. It works out when you’ll run out at your current pace and alerts you at 20% and 5% left (you can change the levels). It also tells you when a limit resets."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which AIs does it support?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "35 so far. Claude, ChatGPT, Grok, Gemini and DeepSeek, plus 30 more marked β that are still in testing, such as Cursor, GitHub Copilot, Kimi, GLM, MiniMax and Perplexity. The full list is on the features page."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does it read my usage? Is it safe?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You open each AI’s own sign-in page inside the app and sign in with your usual account. Sign-ins and usage readings stay on your phone and don’t go through our server, and QuotaRadar never sees your password. For services you connect with an API key (DeepSeek, Kimi and others), the key stays in this phone’s keychain and is only ever sent to that service."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is QuotaRadar free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every feature is free for the first 3 days, and nothing is charged when the trial ends. After that you buy the full version once and keep it for good; it’s not a subscription. There is no free version, so without the purchase the app locks after the trial."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it work on Android?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, it’s on Google Play. Android has a Home Screen widget; the Dynamic Island, Lock Screen widgets, Apple Watch and Siri are iPhone only."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "I got a new phone. Do I pay again?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. With the same Apple ID or Google account, tap “Already bought it? Tap to unlock” in the app."
+      }
+    }
+  ]
+}
+  </script>
+  <link rel="stylesheet" href="../assets/v2.css">
 </head>
 <body>
-  <header class="top">
+  <header class="top" id="top">
     <div class="wrap">
-      <a class="brand" href="./"><img src="../assets/img/icon-192.png" alt="" width="34" height="34">QuotaRadar</a>
-      <nav class="langs" aria-label="Language"><a href="../" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh">繁中</a><a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-hans">简中</a><a href="./" hreflang="en" lang="en" data-lang="en" aria-current="page">EN</a><a href="../ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a><a href="../ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></nav>
+      <a class="brand" href="./"><img src="../assets/img/icon-192.png" alt="" width="38" height="38"><span>QuotaRadar</span></a>
+      <nav class="nav" aria-label="Main menu">
+        <a href="features.html">Features</a>
+        <a href="#plans">Price</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <details class="langs">
+        <summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 2.8c2.6 2.6 3.8 5.7 3.8 9.2s-1.2 6.6-3.8 9.2c-2.6-2.6-3.8-5.7-3.8-9.2S9.4 5.4 12 2.8z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>English</summary>
+        <nav class="menu" aria-label="Language"><a href="../" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh">繁體中文</a><a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-hans">简体中文</a><a href="../en/" hreflang="en" lang="en" data-lang="en" aria-current="page">English</a><a href="../ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a><a href="../ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></nav>
+      </details>
+      <a class="btn red" href="#download">Try free for 3 days</a>
     </div>
   </header>
 
+  <main>
   <section class="hero">
     <div class="wrap">
       <div>
-        <span class="pill">QuotaRadar · AI Limit Tracker</span>
+        <span class="pill"><i>📡</i>AI usage limit tracker</span>
         <h1>How much AI is left, <em>at a glance</em></h1>
-        <p class="lead">On your Home Screen, Lock Screen, Dynamic Island and Apple Watch. A heads-up before you run out, and which AI to use right now.</p>
+        <p class="lede">What’s left on Claude, ChatGPT, Gemini and more, and when each limit resets. On your Home Screen, Lock Screen, Dynamic Island and Apple Watch, with a heads-up before you run out.</p>
         <div class="cta">
         <a class="store" href="https://apps.apple.com/us/app/quotaradar-ai-limit-tracker/id6836609602" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
-        <a class="store soon" href="https://play.google.com/store/apps/details?id=com.quotaradar.app" aria-disabled="true" tabindex="-1" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>Download on the</small><b>Google Play</b></span><span class="tag">Coming soon</span></a>
+        <a class="store" href="https://play.google.com/store/apps/details?id=com.quotaradar.app" rel="noopener" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>Get it on</small><b>Google Play</b></span></a>
         </div>
+        <ul class="note">
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Every feature free for 3 days</li>
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>No sign-up</li>
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>iPhone · Android</li>
+        </ul>
+        <p class="jump"><a href="#all">See what it can do ↓</a></p>
       </div>
-      <div class="phone"><img src="../assets/img/hero-en.jpg" alt="At a glance" width="640" height="1320"></div>
+      <div class="stage" aria-hidden="true">
+        <div class="disc"></div>
+        <div class="phone"><img src="../assets/img/hero-en.jpg" alt="" width="640" height="1320"></div>
+        <div class="sticker s1"><b>⏱️</b>Counts down to the reset</div>
+        <div class="sticker s2"><b>📈</b>When you’ll run out</div>
+        <div class="sticker s3"><b>🔔</b>Alert at 20% left</div>
+      </div>
     </div>
   </section>
 
-  <section class="block" id="about">
+  <div class="who">
     <div class="wrap">
-      <h2>What is QuotaRadar?</h2>
-      <p class="sub">It keeps an eye on your AI limits, so you stop checking web pages and never get cut off mid-conversation.</p>
-      <ol class="steps">
-        <li><b>Sign in as usual</b>Open each AI’s own sign-in page inside the app. No new account.</li>
-        <li><b>Your limits show up</b>What’s left on each AI and when it resets, on one screen.</li>
-        <li><b>Know before you run out</b>It works out when you’ll hit the limit and tells you when to switch.</li>
-      </ol>
+      <span>For anyone who uses AI every day</span>
+      <ul><li>Chatting with AI</li><li>Coding with AI</li><li>Paying for several AIs</li><li>Work and personal accounts</li></ul>
+    </div>
+  </div>
+
+  <section class="block night" id="all">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>What can it do for you?</h2>
+        <p>Tap one to see the screens and the details.</p>
+      </div>
+      <div class="hub reveal">
+        <a href="features.html#overview"><b>📡</b><strong>At a glance</strong><span>What’s left, when it resets, which AI to use now</span></a>
+        <a href="features.html#alerts"><b>🔔</b><strong>Know before you run out</strong><span>Pace forecast, running low, resets, outages</span></a>
+        <a href="features.html#widgets"><b>📱</b><strong>Widgets and Dynamic Island</strong><span>See it without opening the app</span></a>
+        <a href="features.html#stats"><b>📊</b><strong>Stats and monthly report</strong><span>7-day stats, daily calendar, monthly report</span></a>
+        <a href="features.html#watch"><b>⌚</b><strong>Apple Watch and Siri</strong><span>Check your wrist, or just ask</span></a>
+        <a href="features.html#connect"><b>🔐</b><strong>Sign-in and privacy</strong><span>Sign in on each AI’s own page</span></a>
+        <a href="features.html#services"><b>🧩</b><strong>35 AI services</strong><span>Claude, ChatGPT, DeepSeek, Kimi…</span></a>
+        <a href="features.html#looks"><b>🎨</b><strong>Three looks</strong><span>Radar rings, Gradient or Battery</span></a>
+      </div>
+      <div class="center"><a class="btn red big" href="features.html">See all features →</a></div>
     </div>
   </section>
 
-  <section class="block alt" id="features">
+  <section class="block" id="features">
     <div class="wrap">
-      <h2>Everything you need, <em>nothing you don’t</em></h2>
-      <div class="features">
-        <div class="feat"><img src="../assets/shots/en-1-overview.jpg" alt="At a glance" loading="lazy" width="540" height="1173"><div><h3>At a glance</h3><p>Radar rings show what’s left on each AI and when it resets. Best now tells you which one to use. Several accounts per AI.</p></div></div>
-        <div class="feat"><img src="../assets/shots/en-2-pace-alerts.jpg" alt="Know before you run out" loading="lazy" width="540" height="1173"><div><h3>Know before you run out</h3><p>Pace forecast tells you when you’ll hit the limit. Alerts at 20% and 5% left (you choose), plus reset and outage alerts.</p></div></div>
-        <div class="feat"><img src="../assets/shots/en-3-island-widget.jpg" alt="Without opening the app" loading="lazy" width="540" height="1173"><div><h3>Without opening the app</h3><p>Home Screen and Lock Screen widgets and the Dynamic Island count down to the reset.</p></div></div>
-        <div class="feat"><img src="../assets/shots/en-4-themes.jpg" alt="Three looks" loading="lazy" width="540" height="1173"><div><h3>Three looks</h3><p>Radar rings, Gradient or Battery. Widgets and the Dynamic Island change together.</p></div></div>
-        <div class="feat"><img src="../assets/shots/en-5-stats.jpg" alt="7-day stats" loading="lazy" width="540" height="1173"><div><h3>7-day stats</h3><p>How much each AI used in the last 7 days, your busiest hours and your daily average.</p></div></div>
-        <div class="feat"><img src="../assets/shots/en-6-privacy.jpg" alt="Sign-ins stay on your phone" loading="lazy" width="540" height="1173"><div><h3>Sign-ins stay on your phone</h3><p>You sign in on each AI’s own page. Nothing goes through a server, and QuotaRadar never sees your password.</p></div></div>
-        <div class="feat"><img src="../assets/shots/en-7-watch-siri.jpg" alt="Apple Watch and Siri" loading="lazy" width="540" height="1173"><div><h3>Apple Watch and Siri</h3><p>Watch app and complications. Ask “How much is left in QuotaRadar” and Siri reads it out.</p></div></div>
+      <div class="head reveal">
+        <h2>Your AI limits and reset times, in one place</h2>
+        <p>No more checking web pages, and no more getting cut off mid-conversation.</p>
+      </div>
+
+      <article class="feat reveal">
+        <div class="shot"><img src="../assets/shots/en-1-overview.jpg" alt="QuotaRadar overview: Claude, ChatGPT and Grok usage left, reset times and Best now" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>📡</b>At a glance</span>
+          <h3>Every AI limit, <span>on one screen</span></h3>
+          <ul class="checks">
+            <li>Radar rings show what’s left on each AI and when it resets</li>
+            <li>Best now tells you which AI to use right now</li>
+            <li>Up to 3 accounts per AI, so work and personal stay apart</li>
+          </ul>
+          <a class="more" href="features.html#overview">See everything on the overview →</a>
+        </div>
+      </article>
+
+      <article class="feat flip c2 reveal">
+        <div class="shot"><img src="../assets/shots/en-2-pace-alerts.jpg" alt="Pace forecast showing when you’ll hit the limit, and a running-low alert" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>🔔</b>Alerts</span>
+          <h3>When will you run out? <span>It works it out</span></h3>
+          <ul class="checks">
+            <li>Pace forecast: when you’ll hit the limit at your current pace</li>
+            <li>Alerts at 20% and 5% left (you choose the levels)</li>
+            <li>Resets, outages and sign-ins about to expire, too</li>
+          </ul>
+          <a class="more" href="features.html#alerts">See all the alerts →</a>
+        </div>
+      </article>
+
+      <article class="feat c3 reveal">
+        <div class="shot"><img src="../assets/shots/en-3-island-widget.jpg" alt="Dynamic Island and Home Screen widgets counting down to Claude’s 5-hour limit reset" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>📱</b>Widgets and Dynamic Island</span>
+          <h3>See it <span>without opening the app</span></h3>
+          <ul class="checks">
+            <li>Home Screen and Lock Screen widgets count down to the reset</li>
+            <li>What’s left, live in the Dynamic Island</li>
+            <li>A Home Screen widget on Android too</li>
+          </ul>
+          <a class="more" href="features.html#widgets">See widgets and the Dynamic Island →</a>
+        </div>
+      </article>
+
+      <article class="feat flip c4 reveal">
+        <div class="shot"><img src="../assets/shots/en-5-stats.jpg" alt="7-day AI usage stats for each service" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>📊</b>Stats and monthly report</span>
+          <h3>Where it goes, <span>and when</span></h3>
+          <ul class="checks">
+            <li>How much each AI used in the last 7 days, and your busiest hours</li>
+            <li>Daily use calendar: tap any day for its numbers</li>
+            <li>Your month on one image, ready to share</li>
+          </ul>
+          <a class="more" href="features.html#stats">See stats and reports →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block alt" id="extras">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>A few more good things</h2>
+      </div>
+      <div class="minis">
+        <a class="mini reveal" href="features.html#looks"><div class="pic"><img src="../assets/shots/en-4-themes.jpg" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Three looks</h4><p>Radar rings, Gradient or Battery. Widgets and the Dynamic Island change together.</p></div></a>
+        <a class="mini reveal" href="features.html#watch"><div class="pic"><img src="../assets/shots/en-7-watch-siri.jpg" alt="Apple Watch complication and Siri telling you what’s left" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Apple Watch and Siri</h4><p>Complications count down on their own. Ask “How much is left in QuotaRadar” and Siri reads it out.</p></div></a>
+        <a class="mini reveal" href="features.html#connect"><div class="pic"><img src="../assets/shots/en-6-privacy.jpg" alt="Connecting an AI on its own sign-in page inside the app" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Sign in as usual</h4><p>Open each AI’s own sign-in page inside the app. No new account.</p></div></a>
       </div>
     </div>
   </section>
 
   <section class="block" id="ai">
     <div class="wrap">
-      <h2>Works <em>with</em></h2>
-      <p class="sub">Add several accounts for the same AI, like work and personal.</p>
-      <ul class="chips">
-        <li>Claude</li>
-        <li>ChatGPT</li>
-        <li>Grok</li>
-        <li>Gemini</li>
-        <li>DeepSeek</li>
-        <li class="beta">Cursor</li>
-        <li class="beta">GitHub Copilot</li>
-        <li class="beta">Kimi</li>
-        <li class="beta">GLM</li>
-        <li class="beta">MiniMax</li>
-        <li class="beta">OpenRouter</li>
-        <li class="beta">Devin</li>
-      </ul>
+      <div class="head reveal">
+        <h2>Works with</h2>
+        <p>35 services so far, with several accounts per AI. Services marked β are in testing.</p>
+      </div>
+      <ul class="chips reveal"><li>Claude</li><li>ChatGPT</li><li>Grok</li><li>Gemini</li><li>DeepSeek</li><li class="beta">Cursor</li><li class="beta">GitHub Copilot</li><li class="beta">Kimi</li><li class="beta">GLM</li><li class="beta">MiniMax</li><li class="beta">OpenRouter</li><li class="beta">Devin</li></ul>
+      <div class="center"><a class="more" href="features.html#services">See all 35 →</a></div>
       <p class="fine">Services marked β are in testing. QuotaRadar is an independent app and is not affiliated with Anthropic, OpenAI, xAI, Google or Meta; the names are trademarks of their owners. Remaining limits are as reported by each service.</p>
     </div>
   </section>
 
-  <section class="block alt" id="plans">
+  <section class="block alt" id="diff">
     <div class="wrap">
-      <h2>Free and <em>Full version</em></h2>
-      <div class="plans">
-        <div class="plan"><h3>Free version</h3><div class="price">Free</div><p class="note">No sign-up, no ads</p><ul><li>Up to 3 AIs</li><li>Every limit and reset countdown</li><li>Widgets</li><li>Reset alerts</li><li>Radar look</li></ul></div>
-        <div class="plan pro"><h3>Full version</h3><div class="price">One-time purchase</div><p class="note">Yours forever · no subscription</p><ul><li>As many AIs as you like</li><li>Best now: which AI to use</li><li>Pace forecast: when you’ll run out</li><li>Running-low and outage alerts</li><li>7-day stats and busiest hours</li><li>Every look</li><li>Several accounts on the same AI</li></ul></div>
+      <div class="head reveal">
+        <h2>What’s different about QuotaRadar?</h2>
+        <p>It does more than show a percentage.</p>
       </div>
-      <p class="fine">Try the full version free for 3 days from the first time you open the app. The price is shown in your currency on the App Store; buy it inside the app.</p>
+      <div class="diff reveal">
+        <div><b>🧩</b><strong>35 AI services in one app</strong><span>Chat and coding tools, plus AIs from China such as DeepSeek, Kimi, GLM and MiniMax (30 of them still in testing).</span></div>
+        <div><b>👥</b><strong>Up to 3 accounts per AI</strong><span>Work and personal accounts, kept apart.</span></div>
+        <div><b>📈</b><strong>It does the maths</strong><span>It works out when you’ll run out, and tells you which AI to switch to.</span></div>
+        <div><b>🔔</b><strong>Alerts that matter</strong><span>Running low, reset, outage, sign-in about to expire. Quiet from midnight to 7:00.</span></div>
+        <div><b>⌚</b><strong>On your phone and your wrist</strong><span>Widgets, Dynamic Island, Apple Watch and Siri. A Home Screen widget on Android.</span></div>
+        <div><b>💳</b><strong>Pay once</strong><span>No sign-up, no ads, no subscription.</span></div>
+      </div>
     </div>
   </section>
 
-  <section class="block" id="privacy">
+  <section class="block" id="plans">
     <div class="wrap">
-      <h2>Your sign-in <em>stays on your phone</em></h2>
-      <div class="trust"><div><span>🙅</span>No sign-up</div><div><span>🔐</span>You sign in on each AI’s own page; we never see your password</div><div><span>📱</span>Sign-ins and readings stay on your phone, no server in between</div><div><span>🚫</span>No ads in the app</div></div>
-      <p class="more"><a href="../privacy/">Read the full privacy policy →</a></p>
+      <div class="head reveal">
+        <h2>Try it free for 3 days, then buy it once</h2>
+        <p>Every feature is open for 3 days, at no cost.</p>
+      </div>
+      <div class="plans two">
+        <div class="plan reveal">
+          <h3>3-day free trial</h3>
+          <div class="price">Free</div>
+          <p class="sub">Tap “Start the 3-day free trial” in the app</p>
+          <ul class="checks">
+            <li>Every feature open</li>
+            <li>Nothing is charged when the trial ends</li>
+            <li>After 3 days the app, widgets, Dynamic Island and alerts lock</li>
+          </ul>
+          <a class="btn ghost" href="#download">Start the trial</a>
+        </div>
+        <div class="plan best reveal">
+          <span class="flag">No subscription</span>
+          <h3>Full version</h3>
+          <div class="price word">One-time purchase</div>
+          <p class="sub">Pay once · yours forever</p>
+          <ul class="checks">
+            <li>Every AI’s limits, reset countdowns, widgets and Dynamic Island</li>
+            <li>Best now, pace forecast, running-low and outage alerts</li>
+            <li>7-day stats, daily calendar, monthly report and plan check</li>
+            <li>Every look, several accounts per AI</li>
+          </ul>
+          <a class="btn red" href="#download">Download</a>
+        </div>
+      </div>
+      <p class="fine">The price is shown in your local currency on the App Store or Google Play, and you buy it inside the app. There is no free version: if you don’t buy it, the app stays locked after the trial.</p>
     </div>
   </section>
 
-  <section class="block end" id="download">
+  <section class="block alt" id="privacy">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>Your sign-in stays on your phone</h2>
+      </div>
+      <div class="trust reveal">
+        <div><b>🙅</b><strong>No sign-up</strong><span>Open the app and connect your AIs.</span></div>
+        <div><b>🔐</b><strong>Each AI’s own sign-in page</strong><span>QuotaRadar never sees your password.</span></div>
+        <div><b>📱</b><strong>Sign-ins and readings stay on your phone</strong><span>They don’t go through our server.</span></div>
+        <div><b>🚫</b><strong>No ads in the app</strong><span>And no data is sold.</span></div>
+      </div>
+      <p class="fine">The app includes Meta’s ad measurement SDK and sends anonymous usage statistics. Neither includes your AI accounts, sign-ins or usage readings. The privacy policy has the details.</p>
+      <div class="center"><a class="more" href="../privacy/">Read the full privacy policy →</a></div>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>FAQ</h2>
+      </div>
+      <div class="faq reveal">
+        <details><summary>When does my Claude usage limit reset?</summary><p>Claude has a 5-hour limit and a weekly limit, and each one resets at its own time. QuotaRadar shows when each one resets, and the widgets count down to it, so you don’t have to keep checking the usage page.</p></details>
+        <details><summary>How can I check how much Claude or Gemini usage I have left?</summary><p>Connect your account in QuotaRadar and it shows what’s left on each limit, with its reset time, on one screen. The same numbers show on your Home Screen and Lock Screen widgets and on Apple Watch.</p></details>
+        <details><summary>Can it track my Codex usage limit?</summary><p>Yes. Connect your ChatGPT account and QuotaRadar shows your Codex 5-hour and weekly limits and when they reset.</p></details>
+        <details><summary>Does it include Claude Code usage?</summary><p>Yes. Claude Code uses the same 5-hour and weekly limits as your Claude plan, so what QuotaRadar shows for Claude covers both.</p></details>
+        <details><summary>Is there an iPhone widget for AI usage limits?</summary><p>Yes. QuotaRadar has Home Screen and Lock Screen widgets, the Dynamic Island and Apple Watch complications, and they count down to each reset on their own. On Android there’s a Home Screen widget.</p></details>
+        <details><summary>Will it warn me before I hit the limit?</summary><p>Yes. It works out when you’ll run out at your current pace and alerts you at 20% and 5% left (you can change the levels). It also tells you when a limit resets.</p></details>
+        <details><summary>Which AIs does it support?</summary><p>35 so far. Claude, ChatGPT, Grok, Gemini and DeepSeek, plus 30 more marked β that are still in testing, such as Cursor, GitHub Copilot, Kimi, GLM, MiniMax and Perplexity. The full list is on the <a href="features.html#services">features page</a>.</p></details>
+        <details><summary>How does it read my usage? Is it safe?</summary><p>You open each AI’s own sign-in page inside the app and sign in with your usual account. Sign-ins and usage readings stay on your phone and don’t go through our server, and QuotaRadar never sees your password. For services you connect with an API key (DeepSeek, Kimi and others), the key stays in this phone’s keychain and is only ever sent to that service.</p></details>
+        <details><summary>Is QuotaRadar free?</summary><p>Every feature is free for the first 3 days, and nothing is charged when the trial ends. After that you buy the full version once and keep it for good; it’s not a subscription. There is no free version, so without the purchase the app locks after the trial.</p></details>
+        <details><summary>Does it work on Android?</summary><p>Yes, it’s on Google Play. Android has a Home Screen widget; the Dynamic Island, Lock Screen widgets, Apple Watch and Siri are iPhone only.</p></details>
+        <details><summary>I got a new phone. Do I pay again?</summary><p>No. With the same Apple ID or Google account, tap “Already bought it? Tap to unlock” in the app.</p></details>
+      </div>
+      <div class="center"><a class="more" href="../support/">More answers on the support page →</a></div>
+    </div>
+  </section>
+
+  <section class="end" id="download">
     <div class="wrap">
       <img class="icon" src="../assets/img/icon-192.png" alt="" width="96" height="96">
-      <h2>How much AI is left, <em>at a glance</em></h2>
-      <p class="sub">For iPhone, iPad and Apple Watch. Android is coming soon.</p>
+      <h2>How much AI is left, at a glance</h2>
+      <p>Every feature free for 3 days. Nothing is charged when the trial ends.</p>
       <div class="cta">
         <a class="store" href="https://apps.apple.com/us/app/quotaradar-ai-limit-tracker/id6836609602" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
-        <a class="store soon" href="https://play.google.com/store/apps/details?id=com.quotaradar.app" aria-disabled="true" tabindex="-1" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>Download on the</small><b>Google Play</b></span><span class="tag">Coming soon</span></a>
+        <a class="store" href="https://play.google.com/store/apps/details?id=com.quotaradar.app" rel="noopener" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>Get it on</small><b>Google Play</b></span></a>
       </div>
-      <p class="contact">Questions or ideas? See the <a href="../support/">FAQ</a> or email <a href="mailto:sonia6891@gmail.com">sonia6891@gmail.com</a>.</p>
+      <p class="fine">Questions or ideas? See the <a href="../support/">FAQ</a> or email <a href="mailto:sonia6891@gmail.com">sonia6891@gmail.com</a>.</p>
     </div>
   </section>
+  </main>
 
   <footer>
     <div class="wrap">
-      <nav>
-        <a href="../privacy/">Privacy Policy</a>
-        <a href="../support/">Support & FAQ</a>
-        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">Terms (Apple standard EULA)</a>
-        <a href="mailto:sonia6891@gmail.com">Contact</a>
-      </nav>
-      <span>© 2026 <a href="https://pocketjoystudio.com/" rel="noopener">Pocket Joy Studio</a></span>
+      <div>
+        <div class="brandf"><img src="../assets/img/icon-192.png" alt="" width="34" height="34">QuotaRadar</div>
+        <p>Your AI limits at a glance</p>
+      </div>
+      <div><h5>App</h5><a href="features.html">Features</a><a href="#plans">Price</a><a href="#faq">FAQ</a><a href="features.html#services">AI services</a></div>
+      <div><h5>Guides (in Chinese)</h5><a href="../ai-usage-quota.html">What is an AI usage quota?</a><a href="../avoid-hitting-ai-limits.html">How to avoid hitting AI limits</a><a href="../ai-usage-monitoring.html">How to monitor AI usage</a></div>
+      <div><h5>Support</h5><a href="../support/">Support & FAQ</a><a href="../privacy/">Privacy Policy</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">Terms (Apple standard EULA)</a><a href="mailto:sonia6891@gmail.com">Contact</a></div>
+      <div class="copy"><span>QuotaRadar is not affiliated with Anthropic, OpenAI, xAI, Google or Meta.</span><span>© 2026 <a href="https://pocketjoystudio.com/" rel="noopener">Pocket Joy Studio</a></span></div>
     </div>
   </footer>
+
+  <div class="dock" id="dock">
+    <img src="../assets/img/icon-192.png" alt="" width="40" height="40">
+    <div><strong>QuotaRadar</strong><span>Every feature free for 3 days</span></div>
+    <a class="btn red" id="dockbtn" href="#download">Download</a>
+  </div>
+
   <script>
-    document.querySelectorAll('[data-lang]').forEach(function (a) {
-      a.addEventListener('click', function () { try { localStorage.setItem('quotaradar-lang', a.getAttribute('data-lang')); } catch (e) {} });
-    });
+    (function () {
+      document.querySelectorAll('[data-lang]').forEach(function (a) {
+        a.addEventListener('click', function () { try { localStorage.setItem('quotaradar-lang', a.getAttribute('data-lang')); } catch (e) {} });
+      });
+      var top = document.getElementById('top'), dock = document.getElementById('dock'), hero = document.querySelector('.hero, .fhero'), end = document.getElementById('download');
+      var ua = navigator.userAgent || '', btn = document.getElementById('dockbtn');
+      var a = document.querySelector('[data-store="apple"]'), p = document.querySelector('[data-store="play"]');
+      if (/iPhone|iPad|iPod/.test(ua) && a) btn.href = a.href; else if (/Android/.test(ua) && p) btn.href = p.href;
+      function onScroll() {
+        var y = window.scrollY;
+        top.classList.toggle('scrolled', y > 8);
+        if (dock && hero && end) {
+          var past = y > hero.offsetHeight - 80, atEnd = end.getBoundingClientRect().top < window.innerHeight;
+          dock.classList.toggle('show', past && !atEnd);
+        }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -8% 0px' });
+        document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+      } else { document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); }); }
+      var chips = document.querySelectorAll('.chipnav a');
+      if (chips.length && 'IntersectionObserver' in window) {
+        var so = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { chips.forEach(function (c) { c.classList.toggle('on', c.getAttribute('href') === '#' + e.target.id); }); } }); }, { rootMargin: '-45% 0px -50% 0px' });
+        document.querySelectorAll('.fsec, #services, #faq').forEach(function (s) { so.observe(s); });
+      }
+    })();
   </script>
 </body>
 </html>

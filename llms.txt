@@ -1,0 +1,44 @@
+# QuotaRadar (額度雷達 / 额度雷达)
+
+> QuotaRadar is a phone app that shows how much of your AI usage limits is left on services such as Claude, ChatGPT (Codex) and Gemini, and when each limit resets. It shows them in the app, in Home Screen and Lock Screen widgets, in the Dynamic Island and on Apple Watch, and alerts you before you run out.
+
+## What it does
+- Shows what's left on each AI and when each limit resets, on one screen
+- Claude: 5-hour limit and weekly limit, plus per-model weekly limits and extra usage when the plan has them
+- ChatGPT: the Codex 5-hour and weekly limits
+- Gemini: current usage and the weekly limit
+- "Best now": which AI to use right now
+- Pace forecast: when you will run out at your current pace
+- Alerts at 20% and 5% left (adjustable), when a limit resets, when a service is down, and when a sign-in is about to expire
+- 7-day stats, daily use calendar, monthly report
+- Home Screen and Lock Screen widgets, Dynamic Island, Apple Watch and Siri on iPhone; a Home Screen widget on Android
+- Up to 3 accounts per AI
+- 35 AI services supported; 30 of them are marked beta (in testing)
+
+## Sign-in and privacy
+- You sign in on each AI's own sign-in page inside the app; no QuotaRadar account
+- Sign-ins and usage readings stay on the phone and do not go through a QuotaRadar server
+- No ads in the app
+
+## Platforms and languages
+- iPhone (App Store) and Android (Google Play)
+- App languages: Traditional Chinese, Simplified Chinese, English, Japanese, Korean
+
+## Price
+- Every feature free for 3 days; nothing is charged when the trial ends
+- Then a one-time purchase of the full version, at the price the App Store or Google Play shows in your currency
+- No subscription and no free version: without the purchase the app locks after the trial
+
+## Links
+- Home (Traditional Chinese): https://quotaradar.pocketjoystudio.com/
+- English: https://quotaradar.pocketjoystudio.com/en/
+- Features (English): https://quotaradar.pocketjoystudio.com/en/features.html
+- Simplified Chinese: https://quotaradar.pocketjoystudio.com/zh-hans/
+- Japanese: https://quotaradar.pocketjoystudio.com/ja/
+- Korean: https://quotaradar.pocketjoystudio.com/ko/
+- App Store: https://apps.apple.com/app/id6836609602
+- Google Play: https://play.google.com/store/apps/details?id=com.quotaradar.app
+- Support: https://quotaradar.pocketjoystudio.com/support/
+- Privacy policy: https://quotaradar.pocketjoystudio.com/privacy/
+
+QuotaRadar is an independent app by Pocket Joy Studio and is not affiliated with Anthropic, OpenAI, xAI, Google or Meta. Remaining limits are as reported by each service.

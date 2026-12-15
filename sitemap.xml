@@ -1,38 +1,138 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://quotaradar.pocketjoystudio.com/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://quotaradar.pocketjoystudio.com/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://quotaradar.pocketjoystudio.com/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quotaradar.pocketjoystudio.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://quotaradar.pocketjoystudio.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://quotaradar.pocketjoystudio.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quotaradar.pocketjoystudio.com/"/>
   </url>
   <url>
-    <loc>https://quotaradar.pocketjoystudio.com/support/</loc>
-    <lastmod>2026-12-13</lastmod>
-    <priority>0.6</priority>
+    <loc>https://quotaradar.pocketjoystudio.com/zh-hans/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://quotaradar.pocketjoystudio.com/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://quotaradar.pocketjoystudio.com/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quotaradar.pocketjoystudio.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://quotaradar.pocketjoystudio.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://quotaradar.pocketjoystudio.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quotaradar.pocketjoystudio.com/"/>
   </url>
   <url>
-    <loc>https://quotaradar.pocketjoystudio.com/privacy/</loc>
-    <lastmod>2026-12-13</lastmod>
-    <priority>0.6</priority>
+    <loc>https://quotaradar.pocketjoystudio.com/en/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://quotaradar.pocketjoystudio.com/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://quotaradar.pocketjoystudio.com/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quotaradar.pocketjoystudio.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://quotaradar.pocketjoystudio.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://quotaradar.pocketjoystudio.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quotaradar.pocketjoystudio.com/"/>
   </url>
   <url>
-    <loc>https://quotaradar.pocketjoystudio.com/ai-usage-quota.html</loc>
-    <lastmod>2026-12-13</lastmod>
-    <priority>0.8</priority>
+    <loc>https://quotaradar.pocketjoystudio.com/ja/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://quotaradar.pocketjoystudio.com/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://quotaradar.pocketjoystudio.com/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quotaradar.pocketjoystudio.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://quotaradar.pocketjoystudio.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://quotaradar.pocketjoystudio.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quotaradar.pocketjoystudio.com/"/>
   </url>
   <url>
-    <loc>https://quotaradar.pocketjoystudio.com/avoid-hitting-ai-limits.html</loc>
-    <lastmod>2026-12-13</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://quotaradar.pocketjoystudio.com/ai-usage-monitoring.html</loc>
-    <lastmod>2026-12-13</lastmod>
-    <priority>0.8</priority>
+    <loc>https://quotaradar.pocketjoystudio.com/ko/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://quotaradar.pocketjoystudio.com/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://quotaradar.pocketjoystudio.com/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quotaradar.pocketjoystudio.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://quotaradar.pocketjoystudio.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://quotaradar.pocketjoystudio.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quotaradar.pocketjoystudio.com/"/>
   </url>
   <url>
     <loc>https://quotaradar.pocketjoystudio.com/features.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://quotaradar.pocketjoystudio.com/features.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://quotaradar.pocketjoystudio.com/zh-hans/features.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quotaradar.pocketjoystudio.com/en/features.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://quotaradar.pocketjoystudio.com/ja/features.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://quotaradar.pocketjoystudio.com/ko/features.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quotaradar.pocketjoystudio.com/features.html"/>
+  </url>
+  <url>
+    <loc>https://quotaradar.pocketjoystudio.com/zh-hans/features.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://quotaradar.pocketjoystudio.com/features.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://quotaradar.pocketjoystudio.com/zh-hans/features.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quotaradar.pocketjoystudio.com/en/features.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://quotaradar.pocketjoystudio.com/ja/features.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://quotaradar.pocketjoystudio.com/ko/features.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quotaradar.pocketjoystudio.com/features.html"/>
+  </url>
+  <url>
+    <loc>https://quotaradar.pocketjoystudio.com/en/features.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://quotaradar.pocketjoystudio.com/features.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://quotaradar.pocketjoystudio.com/zh-hans/features.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quotaradar.pocketjoystudio.com/en/features.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://quotaradar.pocketjoystudio.com/ja/features.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://quotaradar.pocketjoystudio.com/ko/features.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quotaradar.pocketjoystudio.com/features.html"/>
+  </url>
+  <url>
+    <loc>https://quotaradar.pocketjoystudio.com/ja/features.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://quotaradar.pocketjoystudio.com/features.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://quotaradar.pocketjoystudio.com/zh-hans/features.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quotaradar.pocketjoystudio.com/en/features.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://quotaradar.pocketjoystudio.com/ja/features.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://quotaradar.pocketjoystudio.com/ko/features.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quotaradar.pocketjoystudio.com/features.html"/>
+  </url>
+  <url>
+    <loc>https://quotaradar.pocketjoystudio.com/ko/features.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://quotaradar.pocketjoystudio.com/features.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://quotaradar.pocketjoystudio.com/zh-hans/features.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quotaradar.pocketjoystudio.com/en/features.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://quotaradar.pocketjoystudio.com/ja/features.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://quotaradar.pocketjoystudio.com/ko/features.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quotaradar.pocketjoystudio.com/features.html"/>
+  </url>
+  <url>
+    <loc>https://quotaradar.pocketjoystudio.com/ai-usage-quota.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://quotaradar.pocketjoystudio.com/avoid-hitting-ai-limits.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://quotaradar.pocketjoystudio.com/ai-usage-monitoring.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://quotaradar.pocketjoystudio.com/support/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://quotaradar.pocketjoystudio.com/privacy/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.5</priority>
   </url>
 </urlset>
